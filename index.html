@@ -1229,6 +1229,10 @@ html[data-theme="dark"] .btn-primary:active{transform:scale(.98)}
     <p class="gate-lead" id="gate-sub">ادخل بياناتك بشكل صحيح، وكل حاجة بتتسجل على جهازك إنت بس. مفيش سيرفر ومحدش بيراجع طلبك.</p>
     <p class="gate-login-line" id="gate-account-line">تقدر تعدّل بياناتك بعدين من اسمك اللي فوق !</p>
 
+    <button type="button" id="btn-google-signin" style="display:none;width:100%;margin:6px 0 14px;padding:14px 16px;border:0;border-radius:16px;background:#fff;color:#1f2937;font:600 16px/1.2 system-ui,Tahoma,sans-serif;box-shadow:0 4px 14px rgba(15,23,42,.12);cursor:pointer">
+      <span style="font-weight:700">G</span> &nbsp;سجّل بحساب Google
+    </button>
+    <p id="google-signin-note" style="display:none;margin:0 2px 12px;color:#6b7280;font:13px/1.6 system-ui,Tahoma,sans-serif">تقدّمك هيتحفظ على حسابك ويفضل معاك على أي جهاز.</p>
     <div id="gate-step-1">
     <div class="fld">
       <input id="signup-first" type="text" placeholder="الاسم الأول" maxlength="12" aria-label="الاسم الأول" autocomplete="off" />
@@ -1964,11 +1968,15 @@ window.loadStudyContent = function (cb) {
   var saveWarned = false;
   function save() {
     try {
+      state.updatedAt = Date.now();
       localStorage.setItem(STORE_KEY, JSON.stringify(state, function (k, v) {
         /* أسئلة المحتوى الجاهز مش بتتحفظ — بتتحمّل من الملفات وقت الحاجة، عشان الحفظ يفضل خفيف */
         if (this && this.builtIn && (k === "questions" || k === "explain" || k === "points")) return undefined;
         return v;
       }));
+      if (window.SMCloud && window.SMCloud.queueSave) {
+        try { window.SMCloud.queueSave(localStorage.getItem(STORE_KEY)); } catch (e3) {}
+      }
     } catch (e) {
       // المتصفح مانع الحفظ (مثلًا ملف مفتوح من غير صلاحية) — نقولها مرة واحدة بدل ما نفضل ساكتين
       if (!saveWarned) {
@@ -3643,10 +3651,129 @@ window.loadStudyContent = function (cb) {
     later();
   }
 
+  /* جسر بسيط لمزامنة الحساب (Firebase) — الموقع بيفضل شغال عادي لو النت قطع */
+  window.SMApp = {
+    stateJSON: function () { return JSON.stringify(state); },
+    updatedAt: function () { return state.updatedAt || 0; },
+    onSignedIn: function (user) {
+      var changed = false;
+      if (user && (!state.profile || !state.profile.name)) {
+        var dn = (user.displayName || "").trim();
+        var parts = dn ? dn.split(/\s+/) : [];
+        state.profile = {
+          first: parts[0] || "", last: parts.length > 1 ? parts[parts.length - 1] : "",
+          second: "", third: "",
+          name: dn || (user.email || "").split("@")[0],
+          firstName: parts[0] || "",
+          email: user.email || "",
+          year: "", track: "", school: "", gov: "", system: "", gender: "",
+          since: Date.now()
+        };
+        changed = true;
+      }
+      if (changed) { save(); closeGate(); renderNameChip(); renderStudy(); }
+      else { closeGate(); renderNameChip(); }
+    },
+    applyRemote: function (json) {
+      try {
+        var remote = JSON.parse(json);
+        if (!remote || typeof remote !== "object") return false;
+        localStorage.setItem(STORE_KEY, json);
+        try { sessionStorage.setItem("sm_synced", "1"); } catch (e) {}
+        location.reload();
+        return true;
+      } catch (e) { return false; }
+    },
+    isSignedIn: function () { return !!(state.profile && state.profile.name); }
+  };
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
 
+</script>
+
+<script type="module">
+/* Study Me — مزامنة الحساب عبر Firebase (Spark / مجاني) */
+const CFG = {
+  apiKey: "AIzaSyBPnEdv_6YcqAXaoXk27PRx955y9v4vjOE",
+  authDomain: "study-me-40e91.firebaseapp.com",
+  projectId: "study-me-40e91",
+  storageBucket: "study-me-40e91.firebasestorage.app",
+  messagingSenderId: "1014184793635",
+  appId: "1:1014184793635:web:e86897ac2b62e4a843c396"
+};
+(function () {
+  const btn = document.getElementById("btn-google-signin");
+  const note = document.getElementById("google-signin-note");
+  const show = (on) => { if (btn) btn.style.display = on ? "block" : "none"; if (note) note.style.display = on ? "block" : "none"; };
+  let api = null;
+  const pending = { t: null, last: null };
+
+  window.SMCloud = {
+    ready: false,
+    queueSave: function (json) {
+      if (!api || !api.user || !json) return;
+      pending.last = json;
+      clearTimeout(pending.t);
+      pending.t = setTimeout(function () {
+        if (!pending.last || !api) return;
+        api.save(pending.last).catch(function () {});
+        pending.last = null;
+      }, 1200);
+    }
+  };
+
+  import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js").then(async (appMod) => {
+    const authMod = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js");
+    const dbMod = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js");
+    const app = appMod.initializeApp(CFG);
+    const auth = authMod.getAuth(app);
+    const db = dbMod.getFirestore(app);
+    const provider = new authMod.GoogleAuthProvider();
+    const ref = (uid) => dbMod.doc(db, "users", uid);
+
+    api = {
+      user: null,
+      save: async (json) => {
+        if (!api.user) return;
+        await dbMod.setDoc(ref(api.user.uid), { state: json, updatedAt: Date.now() }, { merge: true });
+      }
+    };
+
+    authMod.onAuthStateChanged(auth, async (user) => {
+      api.user = user || null;
+      window.SMCloud.ready = true;
+      if (!user) { show(true); return; }
+      show(false);
+      try { if (window.SMApp) window.SMApp.onSignedIn(user); } catch (e) {}
+      try {
+        const snap = await dbMod.getDoc(ref(user.uid));
+        const localT = window.SMApp ? window.SMApp.updatedAt() : 0;
+        if (snap.exists()) {
+          const d = snap.data() || {};
+          const remoteT = d.updatedAt || 0;
+          if (remoteT > localT + 1000 && d.state) {
+            window.SMApp.applyRemote(d.state);
+            return;
+          }
+        }
+        const json = window.SMApp ? window.SMApp.stateJSON() : null;
+        if (json) await api.save(json);
+      } catch (e) {}
+    });
+
+    if (btn) btn.addEventListener("click", async () => {
+      try {
+        await authMod.signInWithPopup(auth, provider);
+      } catch (e) {
+        try { await authMod.signInWithRedirect(auth, provider); } catch (e2) {}
+      }
+    });
+
+    try { await authMod.getRedirectResult(auth); } catch (e) {}
+  }).catch(function () { show(false); });
+})();
 </script>
 </body>
 </html>
