@@ -3245,11 +3245,33 @@ window.loadStudyContent = function (cb) {
     $("#btn-signup-cancel").hidden = !editing;
     gateStep(1);
     gate.hidden = false;
+    showStorageWarn();
     gate.scrollTop = 0;
     if (!editing) setTimeout(function () { f.first.focus(); }, 90);
   }
 
   function closeGate() { var g = $("#gate"); if (g) g.hidden = true; }
+
+  /* في متصفحات جوه التطبيقات التخزين بيبقى مقفول، فكل زيارة تبقى زيارة أولى.
+     بدل ما نسأله يسجل كل مرة من غير ما يقولنا ليه، نقولها بوضوح. */
+  function storageOk() {
+    try { localStorage.setItem("__sm_t", "1"); localStorage.removeItem("__sm_t"); return true; }
+    catch (e) { return false; }
+  }
+  function showStorageWarn() {
+    var anchor = document.getElementById("gate-account-line");
+    if (!anchor || !anchor.parentNode) return;
+    var warn = document.getElementById("sm-store-warn");
+    if (!warn) {
+      warn = document.createElement("p");
+      warn.id = "sm-store-warn";
+      warn.setAttribute("dir", "rtl");
+      warn.style.cssText = "margin:10px 2px 0;padding:10px 12px;border-radius:12px;background:#fff4e5;color:#7a4b00;font:13px/1.6 system-ui,Tahoma,sans-serif";
+      warn.textContent = "المتصفح اللي فاتح منه الموقع مش بيحفظ بياناتك، فلو قفلت الصفحة هترجع تسجل من الأول. افتح اللينك في كروم نفسه عشان اسمك وتقدمك يفضلوا معاك.";
+      anchor.parentNode.insertBefore(warn, anchor.nextSibling);
+    }
+    warn.hidden = storageOk();
+  }
 
   /* أرقام عربية → إنجليزي، ومسافات زيادة بتتشال */
   function tidy(v) {
