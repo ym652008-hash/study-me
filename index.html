@@ -23877,7 +23877,7 @@ window.loadStudyContent = function () {
         if (window.__smErr) window.__smErr("فك المحتوى: " + (e && e.message ? e.message : e));
         return;
       }
-      if (sync === true) later();
+      if (sync) later();
       return;
     }
     later();
