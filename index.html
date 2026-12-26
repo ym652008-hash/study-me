@@ -1907,14 +1907,8 @@ window.loadStudyContent = function (cb) {
      المحتوى الحقيقي بيتزود من content.js أو من «+ درس جديد» جوه التطبيق،
      ولحد ما صاحب الموقع يبعت منهجه الحقيقي، كل مادة بتفضل فاضية. */
   function seed() {
-    var subs = [
-      { id: "ar", name: "لغة عربية", emoji: "📖" },
-      { id: "en", name: "إنجليزي", emoji: "📘" },
-      { id: "fr", name: "فرنساوي", emoji: "🥐" },
-      { id: "sci", name: "علوم متكاملة", emoji: "🧪" },
-      { id: "hist", name: "تاريخ وطني", emoji: "🏛️" },
-      { id: "prog", name: "برمجة وذكاء اصطناعي", emoji: "💻" }
-    ];
+    /* مفيش مواد جوه الكود خلاص — المواد بتيجي من ملف المحتوى بأسماء الكتاب نفسه */
+    var subs = [];
     var lessons = {};
     subs.forEach(function (s) { lessons[s.id] = []; });
     return {
@@ -2133,6 +2127,11 @@ window.loadStudyContent = function (cb) {
         mine = { id: src.id, name: src.name, emoji: src.emoji, source: src.source || "", builtIn: true };
         b.subjects.push(mine);
         if (!b.lessons[mine.id]) b.lessons[mine.id] = [];
+      } else if (mine.builtIn) {
+        /* اسم المادة ورمزها من الكتاب نفسه، مش من نسخة قديمة محفوظة على الجهاز */
+        mine.name = src.name;
+        mine.emoji = src.emoji;
+        if (src.source) mine.source = src.source;
       }
       (src.lessons || []).forEach(function (l) {
         var arr = b.lessons[mine.id] || (b.lessons[mine.id] = []);
@@ -2143,6 +2142,19 @@ window.loadStudyContent = function (cb) {
         arr.push(l);
       });
     });
+    /* مواد البداية القديمة اللي مش من منهجه بتتشال من الأجهزة اللي حفظتها قبل كده */
+    var OLD_STARTERS = { en: 1, fr: 1, sci: 1, prog: 1 };
+    var have = {};
+    list.forEach(function (x) { have[x.id] = 1; });
+    var drop = [];
+    b.subjects.forEach(function (sub) {
+      if (OLD_STARTERS[sub.id] && !have[sub.id]) drop.push(sub.id);
+    });
+    if (drop.length) {
+      b.subjects = b.subjects.filter(function (sub) { return drop.indexOf(sub.id) === -1; });
+      drop.forEach(function (id) { delete b.lessons[id]; });
+      if (drop.indexOf(activeSubject) !== -1) activeSubject = null;
+    }
     /* نسخة البرمجة التجريبية القديمة بتتشال لما يبقى فيه مادة حقيقية بنفس الاسم */
     b.subjects = b.subjects.filter(function (sub) {
       if (sub.id !== "prog") return true;
