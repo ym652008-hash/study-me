@@ -2382,7 +2382,9 @@ window.loadStudyContent = function (cb) {
       b.className = "lesson-item";
       b.innerHTML =
         '<span class="li-emoji">' + esc(sub ? sub.emoji : "📚") + "</span>" +
-        '<span class="li-main"><b class="li-title">' + lessonTitleHTML(l.title) + "</b><small>" + nQuestions(lessonQCount(l)) +
+        '<span class="li-main"><b class="li-title">' + lessonTitleHTML(l.title) + "</b><small>" +
+        (l.review ? '<span style="display:inline-block;margin-inline-end:6px;padding:1px 7px;border-radius:999px;background:#fff3d6;color:#8a5a00;font-weight:800">مراجعة</span>&nbsp;' : "") +
+        nQuestions(lessonQCount(l)) +
         (l.notes ? " · فيه ملاحظات" : "") + "</small></span>" +
         (bestOf(l.id) ? '<span class="li-best">🏆 ' + ar(bestOf(l.id)) + "</span>" : "");
       b.onclick = function () { openLesson(l.id); };
@@ -2635,6 +2637,7 @@ window.loadStudyContent = function (cb) {
       choices: choices,
       answer: choices.indexOf(correctText),
       explanation: raw.explanation || "",
+      gloss: raw.gloss || "",
       mistakeId: raw.mistakeId || null
     };
   }
@@ -2703,6 +2706,16 @@ window.loadStudyContent = function (cb) {
     $("#q-index").textContent = "سؤال " + ar(run.i + 1) + " من " + ar(run.questions.length);
     $("#q-bar").style.width = Math.round((run.i / run.questions.length) * 100) + "%";
     $("#q-text").innerHTML = rich(q.q);
+    var gEl = document.getElementById("q-gloss");
+    if (!gEl) {
+      gEl = document.createElement("p");
+      gEl.id = "q-gloss";
+      gEl.setAttribute("dir", "auto");
+      gEl.style.cssText = "margin:8px 0 0;padding:8px 10px;border-radius:12px;background:#f1f6fb;color:#41556b;font:13px/1.7 system-ui,Tahoma,sans-serif";
+      $("#q-text").parentNode.insertBefore(gEl, $("#q-text").nextSibling);
+    }
+    if (q.gloss) { gEl.textContent = "كلمات: " + q.gloss; gEl.hidden = false; }
+    else { gEl.textContent = ""; gEl.hidden = true; }
     $("#feedback").hidden = true;
     $("#feedback").className = "feedback";
     $("#feedback").innerHTML = "";
