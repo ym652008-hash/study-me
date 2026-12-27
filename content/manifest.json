@@ -1,1 +1,708 @@
-{"version":1,"byYear":{"ثانية بكالوريا · الهندسة وعلوم الحاسب · الترم الأول":[{"id":"pai","name":"البرمجة والذكاء الاصطناعي","emoji":"💻","source":"كتاب الطالب — الجزء الأول — وزارة التربية والتعليم 2026-2027","lessons":[{"id":"pai-1-1","unit":"الوحدة الأولى: تكنولوجيا المعلومات والمجتمع","title":"تطور تكنولوجيا المعلومات والتحول الاجتماعي","n":10,"questions":[]},{"id":"pai-1-2","unit":"الوحدة الأولى: تكنولوجيا المعلومات والمجتمع","title":"كيف يعمل الذكاء الاصطناعي","n":10,"questions":[]},{"id":"pai-1-3","unit":"الوحدة الأولى: تكنولوجيا المعلومات والمجتمع","title":"الذكاء الاصطناعي في الحياة اليومية والصناعة","n":10,"questions":[]},{"id":"pai-1-4","unit":"الوحدة الأولى: تكنولوجيا المعلومات والمجتمع","title":"القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي","n":10,"questions":[]},{"id":"pai-2-1","unit":"الوحدة الثانية: الأمن السيبراني","title":"تقنيات التشفير والمصادقة","n":10,"questions":[]},{"id":"pai-2-2","unit":"الوحدة الثانية: الأمن السيبراني","title":"تصميم أمان الشبكات","n":10,"questions":[]},{"id":"pai-2-3","unit":"الوحدة الثانية: الأمن السيبراني","title":"الاستجابة للحوادث وإدارة المخاطر","n":10,"questions":[]},{"id":"pai-3-1","unit":"الوحدة الثالثة: تطبيقات الويب","title":"البنية العامة لتطبيقات الويب","n":10,"questions":[]},{"id":"pai-3-2","unit":"الوحدة الثالثة: تطبيقات الويب","title":"طرق الاتصال في تطبيقات الويب","n":10,"questions":[]},{"id":"pai-3-3","unit":"الوحدة الثالثة: تطبيقات الويب","title":"أساسيات تكنولوجيا الواجهة الأمامية","n":10,"questions":[]},{"id":"pai-4-1","unit":"الوحدة الرابعة: تصميم الويب والوسائط","title":"أنواع الوسائط وخصائصها","n":10,"questions":[]},{"id":"pai-4-2","unit":"الوحدة الرابعة: تصميم الويب والوسائط","title":"تصميم المعلومات وتجربة المستخدم للمواقع الإلكترونية","n":10,"questions":[]},{"id":"pai-4-3","unit":"الوحدة الرابعة: تصميم الويب والوسائط","title":"طرق تقييم المواقع الإلكترونية","n":10,"questions":[]},{"id":"pai-4-4","unit":"الوحدة الرابعة: تصميم الويب والوسائط","title":"عملية التحسين التكراري للمواقع الإلكترونية","n":10,"questions":[]}]},{"id":"ar","name":"اللغة العربية","emoji":"📖","source":"كتاب الطالب — اللغة العربية — الجزء الأول — وزارة التربية والتعليم (طبعة 2026-2027)","lessons":[{"id":"ar-1-1","unit":"الوحدة الأولى: العلم والضمير","title":"العلم بين القانون والضمير","n":10,"questions":[]},{"id":"ar-1-2","unit":"الوحدة الأولى: العلم والضمير","title":"الخلق جوهر الفضيلة (للمنفلوطي)","n":10,"questions":[]},{"id":"ar-1-3","unit":"الوحدة الأولى: العلم والضمير","title":"العلم نور (لمعروف الرصافي)","n":10,"questions":[]},{"id":"ar-مراجعة-1","unit":"الوحدة الأولى: العلم والضمير","title":"مراجعة الوحدة الأولى (اختبار الكتاب)","n":8,"questions":[],"review":true},{"id":"ar-2-1","unit":"الوحدة الثانية: سلطان الكلمة الرقمية","title":"التقنية وصناعة الرأي العام","n":10,"questions":[]},{"id":"ar-2-2","unit":"الوحدة الثانية: سلطان الكلمة الرقمية","title":"بين الذوق والعقل (لأحمد أمين)","n":10,"questions":[]},{"id":"ar-2-3","unit":"الوحدة الثانية: سلطان الكلمة الرقمية","title":"أثر الكلمة وحفظ اللسان (لصالح بن عبد القدوس)","n":10,"questions":[]},{"id":"ar-مراجعة-2","unit":"الوحدة الثانية: سلطان الكلمة الرقمية","title":"مراجعة الوحدة الثانية (اختبار الكتاب)","n":6,"questions":[],"review":true},{"id":"ar-3-1","unit":"الوحدة الثالثة: الإنسان وكرامته","title":"حقوق الإنسان بين العالمية والخصوصية","n":10,"questions":[]},{"id":"ar-3-2","unit":"الوحدة الثالثة: الإنسان وكرامته","title":"الحرية الفكرية (لعباس محمود العقاد)","n":10,"questions":[]},{"id":"ar-3-3","unit":"الوحدة الثالثة: الإنسان وكرامته","title":"يا أخي الإنسان (لإيليا أبي ماضي)","n":10,"questions":[]},{"id":"ar-مراجعة-3","unit":"الوحدة الثالثة: الإنسان وكرامته","title":"مراجعة الوحدة الثالثة (اختبار الكتاب)","n":8,"questions":[],"review":true},{"id":"ar-نحو-1","unit":"النحو","title":"الأسماء الخمسة","n":10,"questions":[]},{"id":"ar-نحو-2","unit":"النحو","title":"الممنوع من الصرف","n":10,"questions":[]},{"id":"ar-نحو-3","unit":"النحو","title":"النعت (الحقيقي والسببي)","n":10,"questions":[]},{"id":"ar-نحو-4","unit":"النحو","title":"العطف وحروف العطف","n":10,"questions":[]},{"id":"ar-بلاغة-1","unit":"البلاغة","title":"الأسلوب الخبري والأسلوب الإنشائي","n":10,"questions":[]},{"id":"ar-بلاغة-2","unit":"البلاغة","title":"الإيجاز والإطناب والتكرار","n":10,"questions":[]},{"id":"ar-بلاغة-3","unit":"البلاغة","title":"الصور البيانية: التشبيه والاستعارة والكناية والمقابلة","n":10,"questions":[]},{"id":"ar-إملاء-1","unit":"الإملاء","title":"التاء المربوطة والهاء (والمفتوحة)","n":10,"questions":[]},{"id":"ar-إملاء-2","unit":"الإملاء","title":"همزة الوصل وهمزة القطع","n":10,"questions":[]},{"id":"ar-إملاء-3","unit":"الإملاء","title":"الهمزة المتوسطة والمتطرفة","n":10,"questions":[]},{"id":"ar-تعبير-1","unit":"التعبير","title":"الفقرة الحجاجية والكتابة التحليلية","n":6,"questions":[]},{"id":"ar-تعبير-2","unit":"التعبير","title":"العرض الشفهي المنظم والحوار والمقابلة","n":5,"questions":[]},{"id":"ar-قراءة-0","unit":"القراءة والاستماع","title":"مهارات القراءة وأنواع الخطاب","n":10,"questions":[]},{"id":"ar-استماع-1","unit":"القراءة والاستماع","title":"نص استماع: الهوية الرقمية","n":10,"questions":[]},{"id":"ar-استماع-2","unit":"القراءة والاستماع","title":"نص استماع: قرار في صمت","n":10,"questions":[]},{"id":"ar-استماع-3","unit":"القراءة والاستماع","title":"نص استماع: خبر في ساعة","n":10,"questions":[]},{"id":"ar-استماع-4","unit":"القراءة والاستماع","title":"نص استماع: حين يهذب الجمال السلوك","n":10,"questions":[]},{"id":"ar-استماع-5","unit":"القراءة والاستماع","title":"نص استماع: مقال أثار نقاشًا","n":10,"questions":[]},{"id":"ar-استماع-6","unit":"القراءة والاستماع","title":"نص استماع: رأي مسئول","n":10,"questions":[]}]},{"id":"hist","name":"التاريخ الوطني","emoji":"🏛️","source":"كتاب الطالب — التاريخ الوطني — الجزء الأول — وزارة التربية والتعليم (طبعة 2026-2027)","lessons":[{"id":"hist-1-1","unit":"الوحدة الأولى: مصر بين الماضي والحاضر","title":"بناء الدولة المصرية واستمرارها عبر التاريخ","n":10,"questions":[]},{"id":"hist-1-2","unit":"الوحدة الأولى: مصر بين الماضي والحاضر","title":"الدولة المصرية القديمة ومقاومة الاحتلال","n":10,"questions":[]},{"id":"hist-1-3","unit":"الوحدة الأولى: مصر بين الماضي والحاضر","title":"التحولات الكبرى في مصر (العصر الوسيط)","n":10,"questions":[]},{"id":"hist-1-4","unit":"الوحدة الأولى: مصر بين الماضي والحاضر","title":"التحولات الكبرى في مصر (العصر الحديث)","n":10,"questions":[]},{"id":"hist-مراجعة-1","unit":"الوحدة الأولى: مصر بين الماضي والحاضر","title":"مراجعة الوحدة الأولى (تقييم الكتاب)","n":3,"questions":[],"review":true},{"id":"hist-2-1","unit":"الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر","title":"سياسات الاحتلال بمصر في العصر الحديث","n":10,"questions":[]},{"id":"hist-2-2","unit":"الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر","title":"صمود الشعب المصري ومقاومة الاحتلال","n":10,"questions":[]},{"id":"hist-2-3","unit":"الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر","title":"ثورة 23 يوليو والتحولات الكبرى في مصر","n":10,"questions":[]},{"id":"hist-2-4","unit":"الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر","title":"الهوية الوطنية في مواجهة الاستعمار الجديد","n":10,"questions":[]},{"id":"hist-مراجعة-2","unit":"الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر","title":"مراجعة الوحدة الثانية (تقييم الكتاب)","n":4,"questions":[],"review":true},{"id":"hist-3-1","unit":"الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا","title":"حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي","n":10,"questions":[]},{"id":"hist-3-2","unit":"الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا","title":"حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي","n":10,"questions":[]},{"id":"hist-3-3","unit":"الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا","title":"مرتكزات الدور المصري إقليميًّا ودوليًّا","n":10,"questions":[]},{"id":"hist-3-4","unit":"الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا","title":"دور مصر في دعم حركات التحرر الوطني","n":10,"questions":[]},{"id":"hist-مراجعة-3","unit":"الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا","title":"مراجعة الوحدة الثالثة (تقييم الكتاب)","n":4,"questions":[],"review":true}]},{"id":"eng","name":"اللغة الإنجليزية","emoji":"🔤","source":"كتاب الوزارة — الجزء الأول","lessons":[{"id":"eng-1-1","unit":"Unit 1 Living Well in a Complex World (Concept 1: Well-being)","title":"Social Media and Self-Image","n":10,"questions":[]},{"id":"eng-1-2","unit":"Unit 1 Living Well in a Complex World (Concept 1: Well-being)","title":"Exploring Modern Lifestyles","n":10,"questions":[]},{"id":"eng-1-3","unit":"Unit 1 Living Well in a Complex World (Concept 1: Well-being)","title":"Whose Responsibility Is It?","n":10,"questions":[]},{"id":"eng-1-4","unit":"Unit 1 Living Well in a Complex World (Concept 1: Well-being)","title":"Understanding Mental Health","n":10,"questions":[]},{"id":"eng-2-1","unit":"Unit 2 Leisure Time (Concept 2: Experiences)","title":"Screen Time and Young People","n":10,"questions":[]},{"id":"eng-2-2","unit":"Unit 2 Leisure Time (Concept 2: Experiences)","title":"Creative Arts as Leisure","n":10,"questions":[]},{"id":"eng-2-3","unit":"Unit 2 Leisure Time (Concept 2: Experiences)","title":"Sport and Physical Activity as Leisure","n":10,"questions":[]},{"id":"eng-2-4","unit":"Unit 2 Leisure Time (Concept 2: Experiences)","title":"Not Exactly a Relaxing Day","n":10,"questions":[]},{"id":"eng-review-A","unit":"Unit 2 Leisure Time (Concept 2: Experiences)","title":"Consolidation Review A: Units 1-2","n":12,"questions":[],"review":true},{"id":"eng-3-1","unit":"Unit 3 Echoes of the Past (Concept 3: Identity)","title":"The Stones That Remember: A Walk Through Karnak","n":10,"questions":[]},{"id":"eng-3-2","unit":"Unit 3 Echoes of the Past (Concept 3: Identity)","title":"The Museum as a Storyteller","n":10,"questions":[]},{"id":"eng-3-3","unit":"Unit 3 Echoes of the Past (Concept 3: Identity)","title":"The Algorithm and the Archive","n":10,"questions":[]},{"id":"eng-3-4","unit":"Unit 3 Echoes of the Past (Concept 3: Identity)","title":"Social Media and Historical Events","n":10,"questions":[]},{"id":"eng-4-1","unit":"Unit 4 The Power of Choice (Concept 4: Consumption and Choice)","title":"Food Waste","n":10,"questions":[]},{"id":"eng-4-2","unit":"Unit 4 The Power of Choice (Concept 4: Consumption and Choice)","title":"More Than a Logo: How Brands Shape What We Buy","n":10,"questions":[]},{"id":"eng-4-3","unit":"Unit 4 The Power of Choice (Concept 4: Consumption and Choice)","title":"Digital Consumption","n":10,"questions":[]},{"id":"eng-4-4","unit":"Unit 4 The Power of Choice (Concept 4: Consumption and Choice)","title":"Sale Culture","n":10,"questions":[]},{"id":"eng-review-B","unit":"Unit 4 The Power of Choice (Concept 4: Consumption and Choice)","title":"Consolidation Review B: Units 3-4","n":12,"questions":[],"review":true},{"id":"eng-5-1","unit":"Unit 5 The Greenhouse Effect (Concept 5: Sharing the Planet)","title":"The Climate Crisis","n":10,"questions":[]},{"id":"eng-5-2","unit":"Unit 5 The Greenhouse Effect (Concept 5: Sharing the Planet)","title":"Renewable Energy: Powering a Sustainable Future","n":10,"questions":[]},{"id":"eng-5-3","unit":"Unit 5 The Greenhouse Effect (Concept 5: Sharing the Planet)","title":"Greening Projects in Egypt","n":10,"questions":[]},{"id":"eng-5-4","unit":"Unit 5 The Greenhouse Effect (Concept 5: Sharing the Planet)","title":"Individual and Collective Actions","n":10,"questions":[]}]}]}}
+{
+ "version": 1,
+ "byYear": {
+  "ثانية بكالوريا · الهندسة وعلوم الحاسب · الترم الأول": [
+   {
+    "id": "pai",
+    "name": "البرمجة والذكاء الاصطناعي",
+    "emoji": "💻",
+    "source": "كتاب الطالب — الجزءان الأول والثاني — وزارة التربية والتعليم (طبعة 2026-2027)",
+    "lessons": [
+     {
+      "id": "pai-1-1",
+      "unit": "الوحدة الأولى: تكنولوجيا المعلومات والمجتمع",
+      "title": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-1-2",
+      "unit": "الوحدة الأولى: تكنولوجيا المعلومات والمجتمع",
+      "title": "كيف يعمل الذكاء الاصطناعي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-1-3",
+      "unit": "الوحدة الأولى: تكنولوجيا المعلومات والمجتمع",
+      "title": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-1-4",
+      "unit": "الوحدة الأولى: تكنولوجيا المعلومات والمجتمع",
+      "title": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-2-1",
+      "unit": "الوحدة الثانية: الأمن السيبراني",
+      "title": "تقنيات التشفير والمصادقة",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-2-2",
+      "unit": "الوحدة الثانية: الأمن السيبراني",
+      "title": "تصميم أمان الشبكات",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-2-3",
+      "unit": "الوحدة الثانية: الأمن السيبراني",
+      "title": "الاستجابة للحوادث وإدارة المخاطر",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-3-1",
+      "unit": "الوحدة الثالثة: تطبيقات الويب",
+      "title": "البنية العامة لتطبيقات الويب",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-3-2",
+      "unit": "الوحدة الثالثة: تطبيقات الويب",
+      "title": "طرق الاتصال في تطبيقات الويب",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-3-3",
+      "unit": "الوحدة الثالثة: تطبيقات الويب",
+      "title": "أساسيات تكنولوجيا الواجهة الأمامية",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-4-1",
+      "unit": "الوحدة الرابعة: تصميم الويب والوسائط",
+      "title": "أنواع الوسائط وخصائصها",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-4-2",
+      "unit": "الوحدة الرابعة: تصميم الويب والوسائط",
+      "title": "تصميم المعلومات وتجربة المستخدم للمواقع الإلكترونية",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-4-3",
+      "unit": "الوحدة الرابعة: تصميم الويب والوسائط",
+      "title": "طرق تقييم المواقع الإلكترونية",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "pai-4-4",
+      "unit": "الوحدة الرابعة: تصميم الويب والوسائط",
+      "title": "عملية التحسين التكراري للمواقع الإلكترونية",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-5-1",
+      "unit": "الترم الثاني — الفصل الخامس: جمع البيانات وتنقيتها",
+      "title": "طرق جمع البيانات",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-5-2",
+      "unit": "الترم الثاني — الفصل الخامس: جمع البيانات وتنقيتها",
+      "title": "تنظيف البيانات وتحويلها",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-5-3",
+      "unit": "الترم الثاني — الفصل الخامس: جمع البيانات وتنقيتها",
+      "title": "البيانات المفتوحة وواجهات برمجة التطبيقات",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-مراجعة-1",
+      "unit": "الترم الثاني — الفصل الخامس: جمع البيانات وتنقيتها",
+      "title": "مراجعة الفصل الخامس (أسئلة الكتاب)",
+      "n": 8,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "ج2-6-1",
+      "unit": "الترم الثاني — الفصل السادس: التحليل والتواصل",
+      "title": "الاستدلال الإحصائي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-6-2",
+      "unit": "الترم الثاني — الفصل السادس: التحليل والتواصل",
+      "title": "استخدام تحليل الانحدار وتقييمه",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-6-3",
+      "unit": "الترم الثاني — الفصل السادس: التحليل والتواصل",
+      "title": "تصور البيانات والتواصل",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-مراجعة-2",
+      "unit": "الترم الثاني — الفصل السادس: التحليل والتواصل",
+      "title": "مراجعة الفصل السادس (أسئلة الكتاب)",
+      "n": 8,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "ج2-7-1",
+      "unit": "الترم الثاني — الفصل السابع: التعلم الآلي والذكاء الاصطناعي",
+      "title": "أساسيات التعلم الآلي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-7-2",
+      "unit": "الترم الثاني — الفصل السابع: التعلم الآلي والذكاء الاصطناعي",
+      "title": "الشبكات العصبية والتعلم العميق",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-7-3",
+      "unit": "الترم الثاني — الفصل السابع: التعلم الآلي والذكاء الاصطناعي",
+      "title": "نماذج اللغة الكبيرة والذكاء الاصطناعي التوليدي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ج2-مراجعة-3",
+      "unit": "الترم الثاني — الفصل السابع: التعلم الآلي والذكاء الاصطناعي",
+      "title": "مراجعة الفصل السابع (أسئلة الكتاب)",
+      "n": 8,
+      "questions": [],
+      "review": true
+     }
+    ]
+   },
+   {
+    "id": "ar",
+    "name": "اللغة العربية",
+    "emoji": "📖",
+    "source": "كتاب الطالب — اللغة العربية — الجزء الأول — وزارة التربية والتعليم (طبعة 2026-2027)",
+    "lessons": [
+     {
+      "id": "ar-1-1",
+      "unit": "الوحدة الأولى: العلم والضمير",
+      "title": "العلم بين القانون والضمير",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-1-2",
+      "unit": "الوحدة الأولى: العلم والضمير",
+      "title": "الخلق جوهر الفضيلة (للمنفلوطي)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-1-3",
+      "unit": "الوحدة الأولى: العلم والضمير",
+      "title": "العلم نور (لمعروف الرصافي)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-مراجعة-1",
+      "unit": "الوحدة الأولى: العلم والضمير",
+      "title": "مراجعة الوحدة الأولى (اختبار الكتاب)",
+      "n": 8,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "ar-2-1",
+      "unit": "الوحدة الثانية: سلطان الكلمة الرقمية",
+      "title": "التقنية وصناعة الرأي العام",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-2-2",
+      "unit": "الوحدة الثانية: سلطان الكلمة الرقمية",
+      "title": "بين الذوق والعقل (لأحمد أمين)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-2-3",
+      "unit": "الوحدة الثانية: سلطان الكلمة الرقمية",
+      "title": "أثر الكلمة وحفظ اللسان (لصالح بن عبد القدوس)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-مراجعة-2",
+      "unit": "الوحدة الثانية: سلطان الكلمة الرقمية",
+      "title": "مراجعة الوحدة الثانية (اختبار الكتاب)",
+      "n": 6,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "ar-3-1",
+      "unit": "الوحدة الثالثة: الإنسان وكرامته",
+      "title": "حقوق الإنسان بين العالمية والخصوصية",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-3-2",
+      "unit": "الوحدة الثالثة: الإنسان وكرامته",
+      "title": "الحرية الفكرية (لعباس محمود العقاد)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-3-3",
+      "unit": "الوحدة الثالثة: الإنسان وكرامته",
+      "title": "يا أخي الإنسان (لإيليا أبي ماضي)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-مراجعة-3",
+      "unit": "الوحدة الثالثة: الإنسان وكرامته",
+      "title": "مراجعة الوحدة الثالثة (اختبار الكتاب)",
+      "n": 8,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "ar-نحو-1",
+      "unit": "النحو",
+      "title": "الأسماء الخمسة",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-نحو-2",
+      "unit": "النحو",
+      "title": "الممنوع من الصرف",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-نحو-3",
+      "unit": "النحو",
+      "title": "النعت (الحقيقي والسببي)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-نحو-4",
+      "unit": "النحو",
+      "title": "العطف وحروف العطف",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-بلاغة-1",
+      "unit": "البلاغة",
+      "title": "الأسلوب الخبري والأسلوب الإنشائي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-بلاغة-2",
+      "unit": "البلاغة",
+      "title": "الإيجاز والإطناب والتكرار",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-بلاغة-3",
+      "unit": "البلاغة",
+      "title": "الصور البيانية: التشبيه والاستعارة والكناية والمقابلة",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-إملاء-1",
+      "unit": "الإملاء",
+      "title": "التاء المربوطة والهاء (والمفتوحة)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-إملاء-2",
+      "unit": "الإملاء",
+      "title": "همزة الوصل وهمزة القطع",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-إملاء-3",
+      "unit": "الإملاء",
+      "title": "الهمزة المتوسطة والمتطرفة",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-تعبير-1",
+      "unit": "التعبير",
+      "title": "الفقرة الحجاجية والكتابة التحليلية",
+      "n": 6,
+      "questions": []
+     },
+     {
+      "id": "ar-تعبير-2",
+      "unit": "التعبير",
+      "title": "العرض الشفهي المنظم والحوار والمقابلة",
+      "n": 5,
+      "questions": []
+     },
+     {
+      "id": "ar-قراءة-0",
+      "unit": "القراءة والاستماع",
+      "title": "مهارات القراءة وأنواع الخطاب",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-استماع-1",
+      "unit": "القراءة والاستماع",
+      "title": "نص استماع: الهوية الرقمية",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-استماع-2",
+      "unit": "القراءة والاستماع",
+      "title": "نص استماع: قرار في صمت",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-استماع-3",
+      "unit": "القراءة والاستماع",
+      "title": "نص استماع: خبر في ساعة",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-استماع-4",
+      "unit": "القراءة والاستماع",
+      "title": "نص استماع: حين يهذب الجمال السلوك",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-استماع-5",
+      "unit": "القراءة والاستماع",
+      "title": "نص استماع: مقال أثار نقاشًا",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "ar-استماع-6",
+      "unit": "القراءة والاستماع",
+      "title": "نص استماع: رأي مسئول",
+      "n": 10,
+      "questions": []
+     }
+    ]
+   },
+   {
+    "id": "hist",
+    "name": "التاريخ الوطني",
+    "emoji": "🏛️",
+    "source": "كتاب الطالب — التاريخ الوطني — الجزء الأول — وزارة التربية والتعليم (طبعة 2026-2027)",
+    "lessons": [
+     {
+      "id": "hist-1-1",
+      "unit": "الوحدة الأولى: مصر بين الماضي والحاضر",
+      "title": "بناء الدولة المصرية واستمرارها عبر التاريخ",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-1-2",
+      "unit": "الوحدة الأولى: مصر بين الماضي والحاضر",
+      "title": "الدولة المصرية القديمة ومقاومة الاحتلال",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-1-3",
+      "unit": "الوحدة الأولى: مصر بين الماضي والحاضر",
+      "title": "التحولات الكبرى في مصر (العصر الوسيط)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-1-4",
+      "unit": "الوحدة الأولى: مصر بين الماضي والحاضر",
+      "title": "التحولات الكبرى في مصر (العصر الحديث)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-مراجعة-1",
+      "unit": "الوحدة الأولى: مصر بين الماضي والحاضر",
+      "title": "مراجعة الوحدة الأولى (تقييم الكتاب)",
+      "n": 3,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "hist-2-1",
+      "unit": "الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر",
+      "title": "سياسات الاحتلال بمصر في العصر الحديث",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-2-2",
+      "unit": "الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر",
+      "title": "صمود الشعب المصري ومقاومة الاحتلال",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-2-3",
+      "unit": "الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر",
+      "title": "ثورة 23 يوليو والتحولات الكبرى في مصر",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-2-4",
+      "unit": "الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر",
+      "title": "الهوية الوطنية في مواجهة الاستعمار الجديد",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-مراجعة-2",
+      "unit": "الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر",
+      "title": "مراجعة الوحدة الثانية (تقييم الكتاب)",
+      "n": 4,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "hist-3-1",
+      "unit": "الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا",
+      "title": "حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-3-2",
+      "unit": "الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا",
+      "title": "حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-3-3",
+      "unit": "الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا",
+      "title": "مرتكزات الدور المصري إقليميًّا ودوليًّا",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-3-4",
+      "unit": "الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا",
+      "title": "دور مصر في دعم حركات التحرر الوطني",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "hist-مراجعة-3",
+      "unit": "الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا",
+      "title": "مراجعة الوحدة الثالثة (تقييم الكتاب)",
+      "n": 4,
+      "questions": [],
+      "review": true
+     }
+    ]
+   },
+   {
+    "id": "eng",
+    "name": "اللغة الإنجليزية",
+    "emoji": "🔤",
+    "source": "كتاب الوزارة — الجزء الأول",
+    "lessons": [
+     {
+      "id": "eng-1-1",
+      "unit": "Unit 1 Living Well in a Complex World (Concept 1: Well-being)",
+      "title": "Social Media and Self-Image",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-1-2",
+      "unit": "Unit 1 Living Well in a Complex World (Concept 1: Well-being)",
+      "title": "Exploring Modern Lifestyles",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-1-3",
+      "unit": "Unit 1 Living Well in a Complex World (Concept 1: Well-being)",
+      "title": "Whose Responsibility Is It?",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-1-4",
+      "unit": "Unit 1 Living Well in a Complex World (Concept 1: Well-being)",
+      "title": "Understanding Mental Health",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-2-1",
+      "unit": "Unit 2 Leisure Time (Concept 2: Experiences)",
+      "title": "Screen Time and Young People",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-2-2",
+      "unit": "Unit 2 Leisure Time (Concept 2: Experiences)",
+      "title": "Creative Arts as Leisure",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-2-3",
+      "unit": "Unit 2 Leisure Time (Concept 2: Experiences)",
+      "title": "Sport and Physical Activity as Leisure",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-2-4",
+      "unit": "Unit 2 Leisure Time (Concept 2: Experiences)",
+      "title": "Not Exactly a Relaxing Day",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-review-A",
+      "unit": "Unit 2 Leisure Time (Concept 2: Experiences)",
+      "title": "Consolidation Review A: Units 1-2",
+      "n": 12,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "eng-3-1",
+      "unit": "Unit 3 Echoes of the Past (Concept 3: Identity)",
+      "title": "The Stones That Remember: A Walk Through Karnak",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-3-2",
+      "unit": "Unit 3 Echoes of the Past (Concept 3: Identity)",
+      "title": "The Museum as a Storyteller",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-3-3",
+      "unit": "Unit 3 Echoes of the Past (Concept 3: Identity)",
+      "title": "The Algorithm and the Archive",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-3-4",
+      "unit": "Unit 3 Echoes of the Past (Concept 3: Identity)",
+      "title": "Social Media and Historical Events",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-4-1",
+      "unit": "Unit 4 The Power of Choice (Concept 4: Consumption and Choice)",
+      "title": "Food Waste",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-4-2",
+      "unit": "Unit 4 The Power of Choice (Concept 4: Consumption and Choice)",
+      "title": "More Than a Logo: How Brands Shape What We Buy",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-4-3",
+      "unit": "Unit 4 The Power of Choice (Concept 4: Consumption and Choice)",
+      "title": "Digital Consumption",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-4-4",
+      "unit": "Unit 4 The Power of Choice (Concept 4: Consumption and Choice)",
+      "title": "Sale Culture",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-review-B",
+      "unit": "Unit 4 The Power of Choice (Concept 4: Consumption and Choice)",
+      "title": "Consolidation Review B: Units 3-4",
+      "n": 12,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "eng-5-1",
+      "unit": "Unit 5 The Greenhouse Effect (Concept 5: Sharing the Planet)",
+      "title": "The Climate Crisis",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-5-2",
+      "unit": "Unit 5 The Greenhouse Effect (Concept 5: Sharing the Planet)",
+      "title": "Renewable Energy: Powering a Sustainable Future",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-5-3",
+      "unit": "Unit 5 The Greenhouse Effect (Concept 5: Sharing the Planet)",
+      "title": "Greening Projects in Egypt",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng-5-4",
+      "unit": "Unit 5 The Greenhouse Effect (Concept 5: Sharing the Planet)",
+      "title": "Individual and Collective Actions",
+      "n": 10,
+      "questions": []
+     }
+    ]
+   }
+  ]
+ }
+}
