@@ -734,6 +734,258 @@
     "source": "",
     "lessons": []
    }
+  ],
+  "أولى بكالوريا · الترم الأول": [
+   {
+    "id": "eng",
+    "name": "اللغة الإنجليزية",
+    "emoji": "🔤",
+    "source": "كتاب الطالب — اللغة الإنجليزية — أولى بكالوريا — الترم الأول — وزارة التربية والتعليم (طبعة 2026-2027)",
+    "lessons": [
+     {
+      "id": "en1-u1-l1",
+      "unit": "Unit 1: Egypt's Heritage",
+      "title": "Taking Pride in Our Beloved Egypt",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u1-l2",
+      "unit": "Unit 1: Egypt's Heritage",
+      "title": "مفردات الوحدة الأولى في جمل من الكتاب",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u1-l3",
+      "unit": "Unit 1: Egypt's Heritage",
+      "title": "Past Simple and Past Continuous",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u1-l4",
+      "unit": "Unit 1: Egypt's Heritage",
+      "title": "Where Pride Begins",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u1-l5",
+      "unit": "Unit 1: Egypt's Heritage",
+      "title": "Essay Structure: Introduction, Body, Conclusion",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u2-l1",
+      "unit": "Unit 2: Hands Help, Hearts Care",
+      "title": "The Warm Bread",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u2-l2",
+      "unit": "Unit 2: Hands Help, Hearts Care",
+      "title": "مفردات الطيبة والعمل التطوعي",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u2-l3",
+      "unit": "Unit 2: Hands Help, Hearts Care",
+      "title": "Modal Verbs: should, must, have to",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u2-l4",
+      "unit": "Unit 2: Hands Help, Hearts Care",
+      "title": "Serving the Community in Times of Danger",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u2-l5",
+      "unit": "Unit 2: Hands Help, Hearts Care",
+      "title": "Show, Don't Just Tell: Descriptive Essay",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u3-l1",
+      "unit": "Unit 3: Truth Vs. Lies",
+      "title": "When Appearances Lie",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u3-l2",
+      "unit": "Unit 3: Truth Vs. Lies",
+      "title": "مفردات الصدق والخداع",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u3-l3",
+      "unit": "Unit 3: Truth Vs. Lies",
+      "title": "Conditionals: Zero, First and Second",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u3-l4",
+      "unit": "Unit 3: Truth Vs. Lies",
+      "title": "The Truth Trap",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u3-l5",
+      "unit": "Unit 3: Truth Vs. Lies",
+      "title": "Essay Development Plan: Words vs Weapons",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u4-l1",
+      "unit": "Unit 4: Save and Shine",
+      "title": "Go Green: Green Manufacturing",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u4-l2",
+      "unit": "Unit 4: Save and Shine",
+      "title": "مفردات البيئة والحملات",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u4-l3",
+      "unit": "Unit 4: Save and Shine",
+      "title": "Verbs + infinitive or -ing form",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u4-l4",
+      "unit": "Unit 4: Save and Shine",
+      "title": "The Water Team",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u4-l5",
+      "unit": "Unit 4: Save and Shine",
+      "title": "Formal Email",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u5-l1",
+      "unit": "Unit 5: Using Technology at Schools",
+      "title": "Why Learning a Foreign Language Matters",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u5-l2",
+      "unit": "Unit 5: Using Technology at Schools",
+      "title": "مفردات اللغات والسفر",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u5-l3",
+      "unit": "Unit 5: Using Technology at Schools",
+      "title": "Countable and Uncountable Nouns + Quantifiers",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u5-l4",
+      "unit": "Unit 5: Using Technology at Schools",
+      "title": "Ramy's Journey with English",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u5-l5",
+      "unit": "Unit 5: Using Technology at Schools",
+      "title": "مقال: إزاي تعلم لغة أجنبية يساعد الطلاب",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u6-l1",
+      "unit": "Unit 6: Job Hunting",
+      "title": "The Modern Job Hunt",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u6-l2",
+      "unit": "Unit 6: Job Hunting",
+      "title": "مفردات سوق الشغل والمقابلات",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u6-l3",
+      "unit": "Unit 6: Job Hunting",
+      "title": "Articles: a, an, the, or no article",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u6-l4",
+      "unit": "Unit 6: Job Hunting",
+      "title": "My Resume: Sami Adel",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-u6-l5",
+      "unit": "Unit 6: Job Hunting",
+      "title": "Writing a CV and the STAR Method",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "en1-rev1-vocab",
+      "unit": "Review 1",
+      "title": "Review 1 - Vocabulary",
+      "n": 10,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "en1-rev1-lang",
+      "unit": "Review 1",
+      "title": "Review 1 - Language (grammar)",
+      "n": 10,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "en1-rev2-vocab",
+      "unit": "Review 2",
+      "title": "Review 2 - Vocabulary",
+      "n": 10,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "en1-rev2-lang",
+      "unit": "Review 2",
+      "title": "Review 2 - Language (grammar)",
+      "n": 10,
+      "questions": [],
+      "review": true
+     }
+    ]
+   }
   ]
  }
 }
