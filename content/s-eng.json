@@ -3195,9 +3195,9 @@
      "q": "What is the main idea of the text 'Nobody owns a migrating bird'?",
      "choices": [
       "Shared natural resources need negotiated governance based on shared evidence and mutual recognition of legitimate needs.",
-      "Wetland conservation should stop because it is too expensive.",
       "Migratory birds should be kept in reserves owned by one country.",
-      "Ecotourism is the only way to protect wildlife."
+      "Ecotourism is the only way to protect wildlife.",
+      "Wetland conservation should stop because it is too expensive."
      ],
      "answer": 0,
      "explanation": "The text states: 'conflicting interests make absolute control impossible — sustainable outcomes require negotiated governance built on shared evidence and mutual recognition of legitimate needs.'",
@@ -3206,48 +3206,48 @@
     {
      "q": "Why can no single country protect a migratory species alone?",
      "choices": [
-      "Because a wetland preserved in one country does not help a bird that starves during a stopover in another.",
       "Because international law forbids national reserves.",
+      "Because a wetland preserved in one country does not help a bird that starves during a stopover in another.",
       "Because migratory birds belong to no continent.",
       "Because birds fly too high to be counted."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The text explains: 'a wetland perfectly preserved in one country doesn't really help a bird that starves during a stopover in another.'",
      "gloss": "stopover = محطة توقف قصيرة"
     },
     {
      "q": "What does the text say about international agreements on protecting migratory species?",
      "choices": [
-      "They have failed and been abandoned.",
       "They are enforced equally in every country.",
-      "They cover only wetlands in Africa.",
-      "They attempt to coordinate protection, but enforcement varies enormously."
+      "They have failed and been abandoned.",
+      "They attempt to coordinate protection, but enforcement varies enormously.",
+      "They cover only wetlands in Africa."
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "'International agreements now attempt to coordinate this kind of protection, though enforcement varies enormously.'",
      "gloss": "enforcement = تنفيذ وإنفاذ"
     },
     {
      "q": "According to the text, what often happens to funding for wetland conservation?",
      "choices": [
-      "It is frequently the first thing cut when budgets tighten.",
-      "It comes only from local fishermen.",
       "It increases every year without limits.",
-      "It is never discussed by governments."
+      "It is never discussed by governments.",
+      "It comes only from local fishermen.",
+      "It is frequently the first thing cut when budgets tighten."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'...funding for wetland conservation is frequently the first thing cut when budgets tighten.'",
      "gloss": "budgets tighten = الميزانيات تضيق"
     },
     {
      "q": "The word 'staggering' in the text means:",
      "choices": [
+      "extremely impressive or surprising in scale",
       "carefully planned",
       "very small and limited",
-      "extremely impressive or surprising in scale",
       "legally approved"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "The vocabulary matching activity defines 'staggering' as 'extremely impressive or surprising in scale'.",
      "gloss": "staggering = مذهل في حجمه"
     },
@@ -3255,21 +3255,21 @@
      "q": "The word 'stopover' means:",
      "choices": [
       "an international law",
-      "a type of wetland plant",
       "a short rest or stop",
+      "a type of wetland plant",
       "a final destination"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "The vocabulary activity defines 'stopover' as 'a short rest or stop', which is where a migrating bird rests and feeds.",
      "gloss": "stopover = محطة توقف"
     },
     {
      "q": "The word 'tighten' (about budgets) means:",
      "choices": [
-      "become larger and easier",
+      "become illegal",
       "become permanent",
       "become more limited, especially because less money is available",
-      "become illegal"
+      "become larger and easier"
      ],
      "answer": 2,
      "explanation": "The vocabulary activity defines 'tighten' as 'become more limited, especially because less money is available'.",
@@ -3279,8 +3279,8 @@
      "q": "Which sentence reports the conservationist's words correctly?",
      "choices": [
       "The conservationist said that migratory birds depended on wetlands being ended.",
-      "The conservationist told that migratory birds depend on wetlands.",
       "The conservationist said to depend on wetlands.",
+      "The conservationist told that migratory birds depend on wetlands.",
       "The conservationist said that migratory birds depend on wetlands."
      ],
      "answer": 3,
@@ -3290,24 +3290,24 @@
     {
      "q": "Choose the grammatically correct sentence:",
      "choices": [
+      "The farmer said that fishing was their livelihood.",
       "The farmer said that fishing were their livelihood.",
       "The farmer said that fishing is their livelihood always were.",
-      "The farmer said that fishing be their livelihood.",
-      "The farmer said that fishing was their livelihood."
+      "The farmer said that fishing be their livelihood."
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "The grammar activity gives 'The farmer said (that) fishing was their livelihood' as the correct reported form of 'Fishing is our livelihood'.",
      "gloss": "reported speech = الكلام المنقول"
     },
     {
      "q": "Choose the correct reported question:",
      "choices": [
+      "Ali asked if I have finished my homework.",
       "Ali asked if I had finished my homework.",
       "Ali asked if did I finish my homework.",
-      "Ali asked if I have finished my homework.",
       "Ali asked if had I finished my homework."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "Yes/No questions are reported with 'if' or 'whether' and normal word order, with the verb moved one step back: 'Ali asked if I had finished my homework.'",
      "gloss": "reported question = سؤال منقول"
     }
@@ -3330,46 +3330,46 @@
     {
      "q": "What is the main idea of 'When Needs Compete'?",
      "choices": [
-      "Elephants can be moved permanently away from farmland.",
-      "Wildlife reserves should be closed to protect farms.",
       "Farmers are always responsible for damage to wildlife.",
-      "When people and wildlife need the same limited land, it is often impossible to say one side is simply right and the other simply wrong."
+      "Wildlife reserves should be closed to protect farms.",
+      "When people and wildlife need the same limited land, it is often impossible to say one side is simply right and the other simply wrong.",
+      "Elephants can be moved permanently away from farmland."
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "The lesson asks as its inquiry question: 'Why is it often impossible to say that one side is simply 'right' and another is simply 'wrong' when human needs and wildlife needs compete over the same land?'",
      "gloss": "compete = تتنافس؛ limited land = أرض محدودة"
     },
     {
      "q": "According to the introduction, what does a shared landscape do?",
      "choices": [
-      "It belongs to whoever owns the largest farm.",
-      "It connects everyone who depends on it, whether they will ever meet.",
       "It separates farmers from wildlife completely.",
-      "It removes the need for any rules."
+      "It belongs to whoever owns the largest farm.",
+      "It removes the need for any rules.",
+      "It connects everyone who depends on it, whether they will ever meet."
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "'A shared landscape connects everyone who depends on it, whether they will ever meet.'",
      "gloss": "shared landscape = مشهد/أرض مشتركة"
     },
     {
      "q": "What can a decision made to protect one side do?",
      "choices": [
-      "It always benefits both sides equally.",
       "It can quietly threaten the survival of the other side.",
       "It has no effect on wildlife.",
+      "It always benefits both sides equally.",
       "It ends all competition over land."
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "'A decision made to protect one side can quietly threaten the survival of the other.'",
      "gloss": "survival = البقاء"
     },
     {
      "q": "What do wildlife researchers suggest about farms and reserves?",
      "choices": [
-      "Reserves should be moved to another country.",
+      "Farms should replace all reserves.",
       "They should be treated as one interconnected landscape, not separate areas with competing interests.",
-      "They should be managed as completely separate areas.",
-      "Farms should replace all reserves."
+      "Reserves should be moved to another country.",
+      "They should be managed as completely separate areas."
      ],
      "answer": 1,
      "explanation": "The lesson asks whether students agree 'that farms and reserves should be treated as one interconnected landscape rather than as separate areas with competing interests', which is the researchers' suggestion.",
@@ -3378,36 +3378,36 @@
     {
      "q": "The word 'prolonged' means:",
      "choices": [
+      "very short",
       "carefully measured",
       "continuing for a long time; extended",
-      "legally forbidden",
-      "very short"
+      "legally forbidden"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "The vocabulary activity defines 'prolonged' as 'continuing for a long time; extended'.",
      "gloss": "prolonged = ممتد وطويل"
     },
     {
      "q": "The word 'trampled' means:",
      "choices": [
-      "stepped heavily on something or someone causing damage or injury",
       "protected by law",
+      "harvested by hand",
       "watered carefully",
-      "harvested by hand"
+      "stepped heavily on something or someone causing damage or injury"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines 'trampled' as 'stepped heavily on something or someone causing damage or injury'.",
      "gloss": "trampled = دُهس أو سُحق بالأقدام"
     },
     {
      "q": "The word 'poaching' means:",
      "choices": [
-      "moving animals to a new habitat",
       "illegal hunting or capturing of wild animals",
       "studying animals in the wild",
+      "moving animals to a new habitat",
       "feeding wild animals in a reserve"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "The vocabulary activity defines 'poaching' as 'illegal hunting or capturing of wild animals'.",
      "gloss": "poaching = صيد غير قانوني"
     },
@@ -3416,8 +3416,8 @@
      "choices": [
       "a fence around a farm",
       "a route or strip of land that allows animals to move safely between habitats",
-      "a building where animals are kept",
-      "a wall that keeps animals inside a reserve"
+      "a wall that keeps animals inside a reserve",
+      "a building where animals are kept"
      ],
      "answer": 1,
      "explanation": "The vocabulary activity defines 'corridor' as 'a route or strip of land that allows animals to move safely between habitats'.",
@@ -3426,24 +3426,24 @@
     {
      "q": "The word 'legitimate' means:",
      "choices": [
-      "allowed by law",
+      "unwanted",
       "temporary",
-      "unexpected",
-      "unwanted"
+      "allowed by law",
+      "unexpected"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The vocabulary activity defines 'legitimate' as 'allowed by law'; the lesson speaks of fishermen's 'legitimate, competing concern'.",
      "gloss": "legitimate = مشروع قانونا"
     },
     {
      "q": "What does the structured debate ask both partners to agree on?",
      "choices": [
-      "One fair rule that could apply to both sides.",
-      "That farmers always win.",
       "That reserves must close.",
-      "That no rules are needed."
+      "That farmers always win.",
+      "That no rules are needed.",
+      "One fair rule that could apply to both sides."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The debate instructions say: 'Together, agree on ONE rule that could apply fairly to both sides.'",
      "gloss": "fair rule = قاعدة عادلة"
     }
@@ -3469,9 +3469,9 @@
      "q": "What specific event motivated Nour to start her campaign?",
      "choices": [
       "She found a sea turtle tangled in a discarded fishing net near Hurghada, and it had already died.",
+      "She read a report about marine plastic in a school textbook.",
       "Fishermen asked her to organize cleanups.",
-      "Her cousin worked for a local hotel.",
-      "She read a report about marine plastic in a school textbook."
+      "Her cousin worked for a local hotel."
      ],
      "answer": 0,
      "explanation": "'Nour was fifteen when she found a sea turtle tangled in a discarded fishing net on a beach near Hurghada. By the time she and her cousin pulled it free, it had already died.'",
@@ -3480,108 +3480,108 @@
     {
      "q": "How did Nour's campaign begin?",
      "choices": [
-      "With funding from two local hotels.",
       "With a formal letter to the government.",
       "With a single Instagram post showing the photograph, captioned with a few furious sentences.",
-      "With a large, organized group of volunteers."
+      "With a large, organized group of volunteers.",
+      "With funding from two local hotels."
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "'What began as a single Instagram post showing the photograph, captioned with barely more than a few furious sentences, slowly turned into something closer to a campaign.'",
      "gloss": "captioned = مكتوب تحتها تعليق"
     },
     {
      "q": "What does the writer mean by the 'gap' Nour is trying to fill?",
      "choices": [
-      "Turtles cannot speak for themselves, lobby a government, or file a complaint, so someone has to advocate for them.",
       "The local government has no environmental office.",
-      "Fishermen do not know how to use new equipment.",
-      "There are too few beach cleanups in Hurghada."
+      "There are too few beach cleanups in Hurghada.",
+      "Turtles cannot speak for themselves, lobby a government, or file a complaint, so someone has to advocate for them.",
+      "Fishermen do not know how to use new equipment."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Marine biologists occasionally comment that turtles cannot speak for themselves, cannot lobby a government or file a complaint about a net left in the water, which is precisely the gap Nour says she is trying to fill.'",
      "gloss": "advocate = يتحدث بالنيابة عن؛ file a complaint = يقدم شكوى"
     },
     {
      "q": "Why were local fishermen not always welcoming of Nour's campaign at first?",
      "choices": [
-      "Fishing was their livelihood, not a hobby, and turtle-friendly equipment would cost them money.",
-      "They were angry about the Instagram post's grammar.",
+      "They wanted to organize the cleanups themselves.",
       "They did not believe sea turtles existed in the area.",
-      "They wanted to organize the cleanups themselves."
+      "They were angry about the Instagram post's grammar.",
+      "Fishing was their livelihood, not a hobby, and turtle-friendly equipment would cost them money."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'Several told her directly that fishing was their livelihood, not a hobby, and that a teenager posting photographs online understood little about the cost of switching to more turtle-friendly equipment.'",
      "gloss": "livelihood = مصدر الرزق"
     },
     {
      "q": "How did Nour respond to the fishermen's objections?",
      "choices": [
+      "She listened to them and added a small fund from donations to help cover safer net attachments.",
       "She stopped the cleanups completely.",
       "She reported them to the government.",
-      "She listened to them and added a small fund from donations to help cover safer net attachments.",
       "She dismissed them and increased her online campaign."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "'Nour has since spent considerable time simply listening to these objections rather than dismissing them. Her campaign now includes a small fund, built from donations, that helps cover the cost of safer net attachments.'",
      "gloss": "objections = اعتراضات؛ compromise = حل وسط"
     },
     {
      "q": "How does Nour describe the compromise she reached?",
      "choices": [
-      "More effective than any amount of online outrage alone.",
       "The only thing she could not achieve.",
-      "A temporary solution she will abandon.",
-      "A defeat for the turtles."
+      "More effective than any amount of online outrage alone.",
+      "A defeat for the turtles.",
+      "A temporary solution she will abandon."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'...a compromise she describes as more effective than any amount of online outrage alone.'",
      "gloss": "online outrage = غضب إلكتروني"
     },
     {
      "q": "What has happened three years on?",
      "choices": [
-      "Cleanups regularly draw more than sixty volunteers, and two local hotels fund equipment directly.",
-      "Nour has stopped using social media.",
+      "Plastic has completely stopped arriving on the beaches.",
       "The campaign has ended and volunteers left.",
-      "Plastic has completely stopped arriving on the beaches."
+      "Cleanups regularly draw more than sixty volunteers, and two local hotels fund equipment directly.",
+      "Nour has stopped using social media."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Three years on, her cleanups have regularly drawn more than sixty volunteers, and two local hotels have begun funding equipment directly.'",
      "gloss": "volunteers = متطوعون"
     },
     {
      "q": "What does Nour believe she has actually achieved?",
      "choices": [
-      "She has solved the wider problem of marine plastic completely.",
       "She has become a marine biologist.",
-      "She has proved that a single furious teenager with a phone can build something that outlasts the anger that started it.",
-      "She has ended fishing in Hurghada."
+      "She has ended fishing in Hurghada.",
+      "She has solved the wider problem of marine plastic completely.",
+      "She has proved that a single furious teenager with a phone can build something that outlasts the anger that started it."
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "'What she believes she has done, more modestly, is to prove that a single furious teenager with a phone can build something that outlasts the anger that started it.'",
      "gloss": "outlasts = يعيش أطول من"
     },
     {
      "q": "The word 'tangled' means:",
      "choices": [
-      "legally protected",
-      "thrown away",
       "caught or twisted together in a confused mess",
-      "carefully folded"
+      "carefully folded",
+      "legally protected",
+      "thrown away"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "The vocabulary activity defines 'tangled' as 'caught or twisted together in a confused mess'.",
      "gloss": "tangled = متشابك"
     },
     {
      "q": "The word 'compromise' means:",
      "choices": [
-      "a legal punishment",
-      "a complete victory for one side",
+      "a written complaint",
       "an agreement reached when each side gives up part of what they wanted",
-      "a written complaint"
+      "a complete victory for one side",
+      "a legal punishment"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "The vocabulary activity defines 'compromise' as 'an agreement reached when each side gives up part of what they wanted'.",
      "gloss": "compromise = حل وسط"
     }
@@ -3606,12 +3606,12 @@
     {
      "q": "What is the main idea of 'Global Citizens, Local Actions'?",
      "choices": [
-      "Global citizenship begins with local, measurable projects even though global problems feel enormous.",
-      "Only governments can solve environmental problems.",
       "Mangroves should replace all other coastal plants.",
+      "Only governments can solve environmental problems.",
+      "Global citizenship begins with local, measurable projects even though global problems feel enormous.",
       "Social media campaigns cannot achieve anything real."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Global problems can feel too enormous for any individual action to matter. Yet local, measurable projects such as restoring one shoreline, or adopting one stretch of coast are often where global citizenship begins.'",
      "gloss": "measurable = قابل للقياس؛ shoreline = خط الساحل"
     },
@@ -3630,24 +3630,24 @@
     {
      "q": "How did the project begin?",
      "choices": [
-      "As a school exam question.",
-      "As a hotel advertising campaign.",
       "As a single marine biology student's university project.",
-      "As a government programme."
+      "As a government programme.",
+      "As a hotel advertising campaign.",
+      "As a school exam question."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "'What began as a single marine biology student's university project has grown into a partnership with three coastal schools.'",
      "gloss": "partnership = شراكة"
     },
     {
      "q": "What do the coastal schools do in the project?",
      "choices": [
-      "They close the beach to visitors.",
-      "They write reports about fishing.",
+      "They raise money for hotels.",
       "Each 'adopts' a stretch of shoreline to monitor and replant mangroves every term.",
-      "They raise money for hotels."
+      "They close the beach to visitors.",
+      "They write reports about fishing."
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "'...three coastal schools, whose students now each 'adopt' a stretch of shoreline to monitor and replant mangroves every term.'",
      "gloss": "adopt a stretch = يتبنى جزءا؛ monitor = يراقب"
     },
@@ -3655,23 +3655,23 @@
      "q": "What do early results suggest?",
      "choices": [
       "The project has failed to attract schools.",
-      "Coastal erosion has doubled.",
       "Mangroves have stopped all fishing in the area.",
-      "Mangrove roots are already reducing coastal erosion in the planted areas."
+      "Mangrove roots are already reducing coastal erosion in the planted areas.",
+      "Coastal erosion has doubled."
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "'UPDATE: Early results suggest mangrove roots are already reducing coastal erosion in the planted areas.'",
      "gloss": "coastal erosion = التآكل الساحلي"
     },
     {
      "q": "'Coastal erosion' means:",
      "choices": [
-      "the protection of marine animals",
+      "the movement of fish between seas",
       "the planting of new trees on a beach",
-      "the gradual wearing away of land along a coastline by wind and water",
-      "the movement of fish between seas"
+      "the protection of marine animals",
+      "the gradual wearing away of land along a coastline by wind and water"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "The media analysis key concepts define coastal erosion as 'the gradual wearing away of land along a coastline by wind and water'.",
      "gloss": "erosion = تآكل"
     },
@@ -3679,9 +3679,9 @@
      "q": "'Citizen science' means:",
      "choices": [
       "ordinary people collecting scientific data as volunteers, often for local projects",
+      "research funded by governments only",
       "science taught only in universities",
-      "the study of citizenship laws",
-      "research funded by governments only"
+      "the study of citizenship laws"
      ],
      "answer": 0,
      "explanation": "The key concepts table defines citizen science as 'ordinary people collecting scientific data as volunteers, often for local projects'.",
@@ -3690,10 +3690,10 @@
     {
      "q": "The word 'measurable' means:",
      "choices": [
-      "existing only as an idea",
+      "continuing without an end",
       "able to be judged or evaluated using a clear, specific standard",
-      "done without any help",
-      "continuing without an end"
+      "existing only as an idea",
+      "done without any help"
      ],
      "answer": 1,
      "explanation": "The vocabulary activity defines 'measurable' as 'able to be judged or evaluated using a clear, specific standard'.",
@@ -3702,24 +3702,24 @@
     {
      "q": "The word 'paralysis' in this lesson means:",
      "choices": [
-      "a scientific measurement",
-      "a physical injury to the legs",
       "a type of coastal erosion",
-      "a state of being unable to act or move, often from fear or feeling overwhelmed"
+      "a physical injury to the legs",
+      "a state of being unable to act or move, often from fear or feeling overwhelmed",
+      "a scientific measurement"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "The vocabulary activity defines 'paralysis' as 'a state of being unable to act or move, often from fear or feeling overwhelmed'.",
      "gloss": "paralysis = شلل/عجز عن الحركة"
     },
     {
      "q": "The word 'single-handedly' means:",
      "choices": [
-      "without any help from anyone else; entirely alone",
       "with a large team",
+      "over a long period",
       "using only one hand",
-      "over a long period"
+      "without any help from anyone else; entirely alone"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines 'single-handedly' as 'without any help from anyone else; entirely alone'.",
      "gloss": "single-handedly = بمفرده"
     }
@@ -3746,8 +3746,8 @@
      "q": "What is the main idea of 'From Hobby to Opportunity'?",
      "choices": [
       "Most opportunities begin with someone spending time on something they enjoy, long before anyone expects it to lead anywhere.",
-      "Only talented people can turn hobbies into work.",
       "Hobbies should never be shared with other people.",
+      "Only talented people can turn hobbies into work.",
       "Every hobby must be turned into a business to be valuable."
      ],
      "answer": 0,
@@ -3757,24 +3757,24 @@
     {
      "q": "How did Mariam start decorating cakes?",
      "choices": [
+      "As part of a school project.",
       "At thirteen, badly and mostly for fun, piping wonky flowers on Friday afternoons.",
       "At sixteen, as a trained professional baker.",
-      "After her parents asked her to start a business.",
-      "As part of a school project."
+      "After her parents asked her to start a business."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'Mariam started decorating cakes the way most people start most hobbies: badly, and mostly for fun. At thirteen, she spent Friday afternoons piping wonky flowers.'",
      "gloss": "wonky = مايل وغير منتظم؛ piping = تزيين بالأنبوبة"
     },
     {
      "q": "Who first called her hobby 'the business'?",
      "choices": [
-      "Her brother, mostly to tease her.",
+      "Her teacher.",
       "A paying customer.",
-      "Mariam herself.",
-      "Her teacher."
+      "Her brother, mostly to tease her.",
+      "Mariam herself."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Her brother, mostly to tease her, began calling it 'the business' months before she ever thought of it that way herself.'",
      "gloss": "to tease = يضايق مداعبا"
     },
@@ -3782,8 +3782,8 @@
      "q": "What was Mariam doing by the time she was sixteen?",
      "choices": [
       "Teaching cake decorating at school.",
-      "Studying abroad.",
       "Running a bakery with employees.",
+      "Studying abroad.",
       "Baking most weekends for paying customers while still doing homework at the kitchen table."
      ],
      "answer": 3,
@@ -3794,9 +3794,9 @@
      "q": "How did the shift from hobby to opportunity happen for Mariam?",
      "choices": [
       "She never decided on a specific day; she simply kept saying yes to the next small request.",
-      "She wrote a business plan and applied for a loan.",
       "Her school organized it for her.",
-      "She decided on her eighteenth birthday."
+      "She decided on her eighteenth birthday.",
+      "She wrote a business plan and applied for a loan."
      ],
      "answer": 0,
      "explanation": "'She did not decide, on any day, to turn her hobby into a business. She simply kept saying yes to the next small request, and each yes required slightly more organization than the last.'",
@@ -3805,48 +3805,48 @@
     {
      "q": "What had the hobby become by the end of that change?",
      "choices": [
-      "Something closer to a part-time job, complete with a waiting list and a pricing sheet.",
-      "A full-time company with ten employees.",
       "A forgotten memory.",
-      "A school subject."
+      "Something closer to a part-time job, complete with a waiting list and a pricing sheet.",
+      "A school subject.",
+      "A full-time company with ten employees."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'What had once been a way of relaxing quietly became something closer to a part-time job, complete with a waiting list and a pricing sheet.'",
      "gloss": "pricing sheet = قائمة أسعار"
     },
     {
      "q": "What do career researchers warn about turning a hobby into paid work?",
      "choices": [
-      "It can drain the joy that made it worth doing in the first place.",
-      "It always makes people unhappy.",
       "It is illegal for teenagers.",
-      "It requires a university degree."
+      "It requires a university degree.",
+      "It can drain the joy that made it worth doing in the first place.",
+      "It always makes people unhappy."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The lesson quotes career researchers warning that turning a hobby into paid work can 'drain the joy that made it worth doing in the first place'.",
      "gloss": "drain the joy = يستنزف المتعة"
     },
     {
      "q": "The word 'wonky' means:",
      "choices": [
-      "not perfectly shaped or steady; slightly crooked",
+      "very expensive",
       "carefully measured",
       "extremely fast",
-      "very expensive"
+      "not perfectly shaped or steady; slightly crooked"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines 'wonky' as 'not perfectly shaped or steady; slightly crooked'.",
      "gloss": "wonky = مايل"
     },
     {
      "q": "The word 'nozzle' means:",
      "choices": [
+      "a narrow part of a pipe or container through which liquid comes out",
       "a large oven for baking",
       "a type of cake",
-      "a list of customers",
-      "a narrow part of a pipe or container through which liquid comes out"
+      "a list of customers"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "The vocabulary activity defines 'nozzle' as 'a narrow part of a pipe or container through which liquid comes out'.",
      "gloss": "nozzle = فوهة"
     },
@@ -3854,11 +3854,11 @@
      "q": "Choose the correct sentence about Mariam's past habit:",
      "choices": [
       "She would be thirteen years old.",
-      "She would be very shy at school every day.",
       "She would pipe wonky flowers onto cupcakes every weekend.",
-      "She would have a small kitchen."
+      "She would have a small kitchen.",
+      "She would be very shy at school every day."
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "The grammar box states that 'would' describes repeated past actions but not normally past states: 'She would pipe wonky flowers onto cupcakes every weekend.'",
      "gloss": "past habit = عادة في الماضي"
     }
@@ -3881,8 +3881,8 @@
     {
      "q": "What is the main idea of 'Building a Community Around Your Passion'?",
      "choices": [
-      "Only paid clubs can bring people together.",
       "Communities form best around money.",
+      "Only paid clubs can bring people together.",
       "A shared passion can turn a private hobby into a small, self-sustaining community.",
       "Hobbies should always stay private."
      ],
@@ -3893,84 +3893,84 @@
     {
      "q": "According to the speaker, what does NOT sustain a group for long on its own?",
      "choices": [
-      "Regular meetings.",
       "A shared place to meet.",
-      "Shared passion alone.",
-      "Repeated acts of generosity."
+      "Repeated acts of generosity.",
+      "Regular meetings.",
+      "Shared passion alone."
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "The lesson's JRE question quotes the speaker: 'shared passion, on its own, rarely sustains a group for long.'",
      "gloss": "sustain = يمسك ويستمر"
     },
     {
      "q": "What does the speaker say actually holds the community together?",
      "choices": [
+      "Small, repeated acts of generosity.",
       "Strict written rules.",
       "Competition between members.",
-      "Small, repeated acts of generosity.",
       "The bicycles themselves."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "The JRE question asks how the speaker shows 'that generosity, more than the bicycles themselves, is what holds Youssef's community together'.",
      "gloss": "generosity = كرم؛ holds together = يمسك"
     },
     {
      "q": "What does the group NOT do, according to the lesson?",
      "choices": [
-      "Keep a logbook of activity.",
       "Meet on Saturdays.",
       "Charge each other for spare parts and repairs.",
-      "Fix bicycles together."
+      "Fix bicycles together.",
+      "Keep a logbook of activity."
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "The listening task asks students to judge the statement 'Members of the group charge each other for spare parts and repairs', which contradicts the speaker's emphasis on generosity.",
      "gloss": "spare parts = قطع غيار"
     },
     {
      "q": "The word 'derailleur' means:",
      "choices": [
-      "a mechanism on a bicycle that moves the chain between gears",
       "a book for recording repairs",
       "a person who repairs bicycles",
+      "a mechanism on a bicycle that moves the chain between gears",
       "a kind of bicycle wheel"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The vocabulary activity defines 'derailleur' as 'a mechanism on a bicycle that moves the chain between gears'.",
      "gloss": "derailleur = ناقل السرعات في العجلة"
     },
     {
      "q": "The word 'sustain' means:",
      "choices": [
-      "keeps something going or enables it to continue over a long period",
-      "stops something suddenly",
+      "repairs something badly",
       "sells something quickly",
-      "repairs something badly"
+      "stops something suddenly",
+      "keeps something going or enables it to continue over a long period"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines 'sustain' as 'keeps something going or enables it to continue over a long period'.",
      "gloss": "sustain = يستمر ويحافظ"
     },
     {
      "q": "The word 'logbook' means:",
      "choices": [
-      "a book of bicycle stories",
+      "a record book used to track events, activities or exchanges over time",
       "a formal law",
       "a list of prices",
-      "a record book used to track events, activities or exchanges over time"
+      "a book of bicycle stories"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "The vocabulary activity defines 'logbook' as 'a record book used to track events, activities, or exchanges over time'.",
      "gloss": "logbook = سجل"
     },
     {
      "q": "The word 'generosity' means:",
      "choices": [
+      "the wish to be famous",
       "the quality of being kind and willing to give time, help or resources freely",
       "the habit of saving money",
-      "the ability to repair machines",
-      "the wish to be famous"
+      "the ability to repair machines"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The vocabulary activity defines 'generosity' as 'the quality of being kind and willing to give time, help, or resources freely'.",
      "gloss": "generosity = كرم وسخاء"
     },
@@ -3989,12 +3989,12 @@
     {
      "q": "An 'unwritten rule' means:",
      "choices": [
-      "a rule or expectation that everyone understands even though it has never been formally written down",
       "a law that the government forgot to publish",
+      "a rule written in a logbook",
       "a rule that nobody follows",
-      "a rule written in a logbook"
+      "a rule or expectation that everyone understands even though it has never been formally written down"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines an unwritten rule as 'a rule or expectation that everyone understands, even though it has never been formally written down'.",
      "gloss": "unwritten rule = قاعدة غير مكتوبة"
     }
@@ -4031,36 +4031,36 @@
     {
      "q": "How did Hassan's first chess lesson begin?",
      "choices": [
-      "As a paid course advertised online.",
-      "In a professional chess club with proper equipment.",
       "At his university, as part of a course.",
-      "At nineteen, in the corner of a youth centre, with one borrowed board and six mismatched pieces."
+      "At nineteen, in the corner of a youth centre, with one borrowed board and six mismatched pieces.",
+      "In a professional chess club with proper equipment.",
+      "As a paid course advertised online."
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "'When Hassan taught his first free chess lesson in the corner of a youth centre with a single borrowed board and six mismatched pieces, he was not thinking about legacy. He was nineteen.'",
      "gloss": "borrowed board = لوح مستعار؛ mismatched = غير متطابق"
     },
     {
      "q": "Why did most of the twelve children come in the first week?",
      "choices": [
-      "Because a poster promised free snacks, not because of the game itself.",
-      "Because they were already strong chess players.",
+      "Because Hassan was famous.",
       "Because their school required it.",
-      "Because Hassan was famous."
+      "Because a poster promised free snacks, not because of the game itself.",
+      "Because they were already strong chess players."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Twelve children showed up that first week, mostly because a poster promised free snacks... he admitted that only two of them seemed genuinely interested in the game itself; the rest simply wanted somewhere to be.'",
      "gloss": "genuinely = بحق؛ snacks = وجبات خفيفة"
     },
     {
      "q": "What changed as the weeks passed?",
      "choices": [
-      "Hassan learned to explain openings in language an eight-year-old could follow, and most weeks the group asked to stay late for one more match.",
-      "The children stopped coming.",
       "Hassan started charging for lessons.",
-      "The centre closed the chess corner."
+      "The children stopped coming.",
+      "The centre closed the chess corner.",
+      "Hassan learned to explain openings in language an eight-year-old could follow, and most weeks the group asked to stay late for one more match."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'He kept showing up anyway, week after week, gradually learning to explain openings in language an eight-year-old could follow, and slowly the ratio shifted, until most weeks nearly the whole group asked to stay late for one more match.'",
      "gloss": "openings = افتتاحيات؛ the ratio shifted = تغيرت النسبة"
     },
@@ -4069,8 +4069,8 @@
      "choices": [
       "It changed the shape of his own passion and made him understand the game more deeply than years of playing alone.",
       "It made him lose interest in chess.",
-      "It was easier than playing.",
-      "It required expensive equipment."
+      "It required expensive equipment.",
+      "It was easier than playing."
      ],
      "answer": 0,
      "explanation": "'Explaining a strategy out loud, repeatedly, to children who asked blunt and occasionally brilliant questions, forced him to understand the game more deeply than years of playing alone ever had.'",
@@ -4079,20 +4079,20 @@
     {
      "q": "What does the writer mean by saying passion 'was reshaped by everyone who touched it'?",
      "choices": [
+      "Passion must stay private to survive.",
       "Passion is not passed on unchanged; the people who share it help build the teacher's own understanding.",
-      "Passion disappears when it is shared.",
       "Only the teacher shapes the students.",
-      "Passion must stay private to survive."
+      "Passion disappears when it is shared."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'Passion, it turned out, did not simply get passed on intact from one person to the next; it was reshaped by everyone who touched it, and Hassan's own understanding of chess became... something the children had helped build.'",
      "gloss": "reshaped = أعيد تشكيلها؛ intact = كما هي"
     },
     {
      "q": "What happened three years later?",
      "choices": [
-      "Hassan became a professional chess player.",
       "The children all stopped playing chess.",
+      "Hassan became a professional chess player.",
       "Hassan moved to another city, and a former student of sixteen took over the sessions.",
       "The youth centre closed permanently."
      ],
@@ -4103,36 +4103,36 @@
     {
      "q": "The word 'blunt' means:",
      "choices": [
-      "direct and honest, sometimes without much politeness",
+      "extremely long",
       "very shy",
       "carefully hidden",
-      "extremely long"
+      "direct and honest, sometimes without much politeness"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines 'blunt' as 'direct and honest, sometimes without much politeness'.",
      "gloss": "blunt = صريح بلا مجاملة"
     },
     {
      "q": "The phrase 'the ratio shifted' means:",
      "choices": [
+      "the proportion between two amounts changed",
       "the children changed schools",
       "the chess board was replaced",
-      "the lesson was cancelled",
-      "the proportion between two amounts changed"
+      "the lesson was cancelled"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "The vocabulary activity defines 'the ratio shifted' as 'the proportion between two amounts changed' — from mostly uninterested children to most asking to stay late.",
      "gloss": "ratio = نسبة؛ proportion = نسبة"
     },
     {
      "q": "The phrase 'in a real sense' means:",
      "choices": [
+      "in a foreign language",
       "in a true or meaningful way",
       "in a funny way",
-      "in a written record",
-      "in a foreign language"
+      "in a written record"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The vocabulary activity defines 'in a real sense' as 'in a true or meaningful way', as in 'Hassan's understanding of chess became, in a real sense, something the children had helped build'.",
      "gloss": "in a real sense = بمعنى حقيقي"
     }
@@ -4156,72 +4156,72 @@
     {
      "q": "What is the main idea of 'Time Well Spent'?",
      "choices": [
-      "Students should give up hobbies during exam years.",
-      "Hobbies require at least ten hours a week to develop.",
       "Only naturally talented people keep a hobby going.",
-      "A passion needs a small, protected, repeated amount of time rather than unlimited free time."
+      "Hobbies require at least ten hours a week to develop.",
+      "A passion needs a small, protected, repeated amount of time rather than unlimited free time.",
+      "Students should give up hobbies during exam years."
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "'A passion does not need unlimited free time to survive; it needs a small, protected, repeated amount of time.'",
      "gloss": "protected time = وقت محمي؛ repeated = متكرر"
     },
     {
      "q": "What did SideQuestEG find when it asked 200 students about time spent on hobbies?",
      "choices": [
+      "All of them spent exactly 15 minutes a day.",
       "Most students spent more than 20 hours a week on hobbies.",
       "Almost none of them had a hobby.",
-      "The average answer was just 3 hours a week, yet 90% said it was their favourite part of the week.",
-      "All of them spent exactly 15 minutes a day."
+      "The average answer was just 3 hours a week, yet 90% said it was their favourite part of the week."
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "'We asked 200 students how much time they spend weekly on a hobby outside school. Average answer: just 3 hours. Yet 90% said it was their favourite part of the week.'",
      "gloss": "average = متوسط"
     },
     {
      "q": "What does Salma do, and for how long?",
      "choices": [
-      "She writes a book every month.",
-      "She has just started drawing this year.",
       "She spends 20 minutes most evenings on a comic she has been drawing for two years.",
+      "She has just started drawing this year.",
+      "She writes a book every month.",
       "She draws for five hours every weekend."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "'Meet Salma, who spends 20 minutes most evenings on a comic she has been drawing for two years.'",
      "gloss": "comic = قصة مصورة"
     },
     {
      "q": "What did Salma say she used to think?",
      "choices": [
-      "That small amounts of time were not worth setting aside.",
       "That drawing comics was a waste of money.",
-      "That she would never finish school.",
-      "That she needed a professional studio."
+      "That small amounts of time were not worth setting aside.",
+      "That she needed a professional studio.",
+      "That she would never finish school."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'I used to think small amounts of time weren't worth setting aside... Now I know 20 minutes, every day, is more effective than an occasional effort... adds up to a finished book.'",
      "gloss": "set aside = يخصص"
     },
     {
      "q": "What is the account's next challenge?",
      "choices": [
-      "Pick one passion project and spend just 15 minutes a day on it, with no pressure to finish anything.",
-      "Finish a whole project in one weekend.",
+      "Spend three hours a day on a hobby.",
       "Stop all hobbies for a month.",
-      "Spend three hours a day on a hobby."
+      "Pick one passion project and spend just 15 minutes a day on it, with no pressure to finish anything.",
+      "Finish a whole project in one weekend."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Our next challenge starts Monday: pick one passion project and spend just 15 minutes a day on it, no pressure to finish anything. Consistency beats intensity.'",
      "gloss": "consistency beats intensity = الاستمرارية تغلب الكثافة"
     },
     {
      "q": "'Consistency' in the media analysis table means:",
      "choices": [
-      "doing something regularly and reliably over time",
-      "changing your hobby often",
       "finishing a project quickly",
-      "working as hard as possible in one session"
+      "changing your hobby often",
+      "working as hard as possible in one session",
+      "doing something regularly and reliably over time"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The media analysis table defines 'consistency' as 'doing something regularly and reliably over time'.",
      "gloss": "consistency = الاستمرارية"
     },
@@ -4229,8 +4229,8 @@
      "q": "'Deliberate practice' means:",
      "choices": [
       "focused, intentional effort aimed at improving a specific skill",
-      "practising without any goal",
       "practising only when you feel inspired",
+      "practising without any goal",
       "teaching someone else a skill"
      ],
      "answer": 0,
@@ -4242,8 +4242,8 @@
      "choices": [
       "a way of organising time",
       "a state of physical or mental exhaustion caused by prolonged stress or overwork",
-      "a type of hobby project",
-      "a sudden increase in energy"
+      "a sudden increase in energy",
+      "a type of hobby project"
      ],
      "answer": 1,
      "explanation": "The media analysis table defines 'burnout' as 'a state of physical or mental exhaustion caused by prolonged stress or overwork'.",
@@ -4252,24 +4252,24 @@
     {
      "q": "The word 'amateur' means:",
      "choices": [
+      "a person who teaches beginners",
       "a professional athlete",
       "someone who does an activity for enjoyment rather than as a profession",
-      "a paid expert",
-      "a person who teaches beginners"
+      "a paid expert"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "The vocabulary activity defines 'amateur' as 'someone who does an activity for enjoyment rather than as a profession'.",
      "gloss": "amateur = هاوٍ"
     },
     {
      "q": "The word 'myth' means:",
      "choices": [
-      "a widely believed idea that is not actually true",
-      "a type of schedule",
       "a long story about gods",
-      "a scientific fact"
+      "a type of schedule",
+      "a scientific fact",
+      "a widely believed idea that is not actually true"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines 'myth' as 'a widely believed idea that is not actually true'.",
      "gloss": "myth = اعتقاد خاطئ شائع"
     }
@@ -4292,36 +4292,36 @@
     {
      "q": "Why is vocational education important for young people in Egypt, according to the lesson?",
      "choices": [
+      "It equips them with practical skills, helps them find jobs more quickly, and supports Egypt's economic growth.",
       "It replaces all academic education.",
       "It guarantees a job for every graduate.",
-      "It equips them with practical skills, helps them find jobs more quickly, and supports Egypt's economic growth.",
       "It focuses mainly on theoretical subjects."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "'Vocational education is important because it equips young people with practical skills, helps them find jobs more quickly, and supports Egypt's economic growth.'",
      "gloss": "equip = يجهز ويسلح بالمهارات"
     },
     {
      "q": "What is the order of the pathway shown in the unit opener?",
      "choices": [
-      "Education → skills training → employment → innovation → national progress",
       "Employment → education → innovation → training",
-      "Innovation → employment → education → training",
-      "Training → national progress → education → employment"
+      "Education → skills training → employment → innovation → national progress",
+      "Training → national progress → education → employment",
+      "Innovation → employment → education → training"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The pathway diagram reads: Education (academic and vocational) → Skills Training → Employment → Innovation → National Progress.",
      "gloss": "pathway = مسار؛ innovation = ابتكار"
     },
     {
      "q": "Does vocational education focus mainly on theoretical subjects?",
      "choices": [
-      "It has no fixed content at all.",
-      "Yes, it avoids workshops and training centres.",
       "Yes, it is almost entirely theoretical.",
-      "No; it is hands-on and practical, focusing on real tasks."
+      "Yes, it avoids workshops and training centres.",
+      "No; it is hands-on and practical, focusing on real tasks.",
+      "It has no fixed content at all."
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "The vocabulary in the lesson defines practical skills as 'abilities used directly in real tasks' and hands-on experience as 'learning by doing, not just theory', so the statement that vocational education is mainly theoretical is false.",
      "gloss": "hands-on = تطبيقي بالعمل المباشر"
     },
@@ -4329,8 +4329,8 @@
      "q": "What have authorities done to support vocational education?",
      "choices": [
       "Closed vocational programmes.",
-      "Removed practical training from the curriculum.",
       "Replaced workshops with lectures.",
+      "Removed practical training from the curriculum.",
       "Established new schools and training centres."
      ],
      "answer": 3,
@@ -4340,12 +4340,12 @@
     {
      "q": "'Vocational education' means:",
      "choices": [
+      "training in specific jobs and careers",
       "learning only from textbooks",
       "the study of ancient languages",
-      "training in specific jobs and careers",
       "general knowledge without a job focus"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "The vocabulary activity defines vocational education as 'training in specific jobs and careers'.",
      "gloss": "vocational = مهني"
     },
@@ -4364,24 +4364,24 @@
     {
      "q": "'Practical skills' means:",
      "choices": [
-      "abilities used directly in real tasks",
       "ideas studied only in theory",
-      "marks gained in exams",
-      "rules written in a book"
+      "rules written in a book",
+      "abilities used directly in real tasks",
+      "marks gained in exams"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The vocabulary activity defines practical skills as 'abilities used directly in real tasks'.",
      "gloss": "practical = عملي"
     },
     {
      "q": "'Economic development' means:",
      "choices": [
-      "growth and improvement of a country's economy",
       "an increase in school fees",
+      "the closing of training centres",
       "a fall in the number of workers",
-      "the closing of training centres"
+      "growth and improvement of a country's economy"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines economic development as 'growth and improvement of a country's economy'.",
      "gloss": "economic development = التنمية الاقتصادية"
     },
@@ -4389,9 +4389,9 @@
      "q": "Complete the summary: 'Vocational education ............... students with the skills they need for future careers.'",
      "choices": [
       "equips",
-      "equip",
       "equipped",
-      "equipping"
+      "equipping",
+      "equip"
      ],
      "answer": 0,
      "explanation": "The summary activity uses 'equips' in the present simple: 'Vocational education equips students with the skills they need for future careers.'",
@@ -4400,12 +4400,12 @@
     {
      "q": "Choose the correct present continuous sentence about current trends in work:",
      "choices": [
-      "The job market is changing faster than ever before.",
-      "The job market changes faster than ever before yesterday.",
       "The job market is change faster than ever before.",
-      "The job market are changing faster than ever before."
+      "The job market is changing faster than ever before.",
+      "The job market are changing faster than ever before.",
+      "The job market changes faster than ever before yesterday."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The grammar box gives 'The job market is changing faster than ever before' as the present continuous used for current trends.",
      "gloss": "present continuous = المضارع المستمر"
     }
@@ -4430,24 +4430,24 @@
     {
      "q": "What does Ahmed study at his vocational school?",
      "choices": [
-      "Modern farming techniques, irrigation systems, crop production and livestock care.",
-      "Culinary arts and food presentation.",
       "Ship systems and navigation technology.",
-      "Hotel operations and event planning."
+      "Hotel operations and event planning.",
+      "Modern farming techniques, irrigation systems, crop production and livestock care.",
+      "Culinary arts and food presentation."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'I'm studying at an agricultural vocational school. We learn about modern farming techniques, irrigation systems, crop production, and livestock care.'",
      "gloss": "irrigation = الري؛ livestock = المواشي"
     },
     {
      "q": "Why did Ahmed choose agriculture?",
      "choices": [
-      "Because agriculture is essential for Egypt's future, with large-scale desert projects expanding farmland and food production.",
-      "Because it was the easiest programme to enter.",
       "Because his family owns a hotel.",
-      "Because he wants to work in Greece."
+      "Because it was the easiest programme to enter.",
+      "Because he wants to work in Greece.",
+      "Because agriculture is essential for Egypt's future, with large-scale desert projects expanding farmland and food production."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'I chose this field because agriculture is essential for Egypt's future. Our country is undertaking large-scale development projects in desert areas to expand agricultural land, increase food production, and raise livestock.'",
      "gloss": "desert areas = مناطق صحراوية"
     },
@@ -4456,8 +4456,8 @@
      "choices": [
       "It combines creativity with technical skills, and Italy's food culture makes it important for restaurants, hotels and tourism.",
       "It is only about washing dishes.",
-      "It requires no training at all.",
-      "It is less useful than marine engineering."
+      "It is less useful than marine engineering.",
+      "It requires no training at all."
      ],
      "answer": 0,
      "explanation": "'I love this field because it combines creativity with technical skills. Italy is famous for its food culture, so vocational schools play an important role in preparing students for careers in restaurants, hotels, and tourism.'",
@@ -4466,24 +4466,24 @@
     {
      "q": "What does Youssef from Algeria study, and why?",
      "choices": [
+      "Marine engineering, because of the shipping industry.",
       "IT and cybersecurity, because technology is essential across industries and security professionals are needed everywhere.",
       "Agriculture, because of desert projects.",
-      "Tourism, because Algeria attracts many visitors.",
-      "Marine engineering, because of the shipping industry."
+      "Tourism, because Algeria attracts many visitors."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'I'm studying IT and cybersecurity... Technology is becoming essential across industries, so cybersecurity professionals are needed everywhere.'",
      "gloss": "cybersecurity = الأمن السيبراني"
     },
     {
      "q": "What does Nadia study, and what does she say about it?",
      "choices": [
-      "Tourism and hospitality management, because tourism is one of the most important sectors of the Egyptian economy.",
       "Culinary arts, because Egypt is famous for food.",
       "Marine engineering, because of the Suez Canal.",
+      "Tourism and hospitality management, because tourism is one of the most important sectors of the Egyptian economy.",
       "Cybersecurity, because of the digital economy."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'I'm studying tourism and hospitality management... Tourism is one of the most important sectors of the Egyptian economy, so vocational schools help students develop the skills employers need.'",
      "gloss": "hospitality = الضيافة"
     },
@@ -4491,11 +4491,11 @@
      "q": "Why does Dimitri say marine engineers are always in demand in Greece?",
      "choices": [
       "Because the sea is calm all year.",
-      "Because Greece has one of the world's largest shipping industries.",
+      "Because tourism is declining.",
       "Because Greece has no universities.",
-      "Because tourism is declining."
+      "Because Greece has one of the world's largest shipping industries."
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "'Greece has one of the world's largest shipping industries, so skilled marine engineers are always in demand.'",
      "gloss": "shipping industry = صناعة الشحن البحري"
     },
@@ -4503,9 +4503,9 @@
      "q": "What does Dimitri's saying 'smooth seas do not make skillful sailors' mean here?",
      "choices": [
       "Difficult experiences help people become stronger professionals.",
-      "Sailors should avoid rough seas.",
+      "Shipping is an easy industry.",
       "Only calm weather produces good engineers.",
-      "Shipping is an easy industry."
+      "Sailors should avoid rough seas."
      ],
      "answer": 0,
      "explanation": "'The work can be challenging, but as we say, smooth seas do not make skillful sailors. Difficult experiences help us become stronger professionals.'",
@@ -4514,36 +4514,36 @@
     {
      "q": "What conclusion does Ahmed reach at the end?",
      "choices": [
-      "Academic education is better than vocational education.",
       "Only European vocational schools are useful.",
       "Vocational schools prepare students for different industries but share the same goal of practical skills, meaningful careers and national development.",
-      "All countries should teach the same subjects."
+      "All countries should teach the same subjects.",
+      "Academic education is better than vocational education."
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "'Vocational schools in different countries prepare students for different industries. However, they all share the same goal: helping young people gain practical skills, find meaningful careers, and contribute to their countries' development.'",
      "gloss": "contribute = يسهم"
     },
     {
      "q": "'Marine engineering' means:",
      "choices": [
+      "the management of hotels",
       "the study of farming and livestock",
       "the study of ships and maritime systems",
-      "the management of hotels",
       "the protection of computer networks"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "The vocabulary activity defines marine engineering as 'study of ships and maritime systems'.",
      "gloss": "marine = بحري"
     },
     {
      "q": "'Hospitality management' means:",
      "choices": [
-      "managing services for guests in hotels and tourism",
-      "training in farming and crop production",
       "protecting digital systems",
-      "professional cooking and food preparation"
+      "professional cooking and food preparation",
+      "training in farming and crop production",
+      "managing services for guests in hotels and tourism"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines hospitality management as 'managing services for guests in hotels and tourism'.",
      "gloss": "hospitality management = إدارة الضيافة"
     }
@@ -4569,9 +4569,9 @@
      "q": "Why are teamwork, responsibility and character development as important as technical knowledge?",
      "choices": [
       "Because they help people work effectively with others, solve problems and behave professionally in the workplace.",
-      "Because they replace technical knowledge completely.",
+      "Because they are easier to teach than technical skills.",
       "Because employers do not care about technical skills.",
-      "Because they are easier to teach than technical skills."
+      "Because they replace technical knowledge completely."
      ],
      "answer": 0,
      "explanation": "'Teamwork, responsibility, and character development are as important as technical knowledge because they help people work effectively with others, solve problems, and behave professionally in the workplace.'",
@@ -4580,24 +4580,24 @@
     {
      "q": "What does the text say about teaching technical skills compared with values?",
      "choices": [
-      "Technical skills can often be taught through training, while discipline, communication, reliability and respect take time to develop.",
       "Values can be taught in one lesson.",
-      "Technical skills cannot be taught at all.",
-      "Both take exactly the same time."
+      "Technical skills can often be taught through training, while discipline, communication, reliability and respect take time to develop.",
+      "Both take exactly the same time.",
+      "Technical skills cannot be taught at all."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'While technical skills can often be taught through training, qualities such as discipline, communication, reliability, and respect take time to develop.'",
      "gloss": "reliability = الاعتمادية"
     },
     {
      "q": "What is Cleaning Time (Soji)?",
      "choices": [
-      "A Tokkatsu activity in which students work together to clean classrooms and shared spaces.",
-      "A weekly exam about hygiene.",
       "A punishment for late students.",
+      "A weekly exam about hygiene.",
+      "A Tokkatsu activity in which students work together to clean classrooms and shared spaces.",
       "A job given to cleaners only."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'One of the most well-known Tokkatsu activities is Cleaning Time (Soji). Instead of relying on others to clean the school, students work together to clean classrooms and shared spaces.'",
      "gloss": "shared spaces = مساحات مشتركة"
     },
@@ -4605,59 +4605,59 @@
      "q": "What does Soji teach students?",
      "choices": [
       "Only how to use cleaning products.",
-      "Responsibility, respect for the environment and appreciation for all forms of work.",
+      "That cleaning is a lowly job.",
       "That exams matter more than behaviour.",
-      "That cleaning is a lowly job."
+      "Responsibility, respect for the environment and appreciation for all forms of work."
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "'This activity teaches responsibility, respect for the environment, and appreciation for all forms of work.'",
      "gloss": "appreciation = تقدير"
     },
     {
      "q": "What other activities do EJS students take part in?",
      "choices": [
-      "Individual competitions with no cooperation.",
       "Group discussions and class meetings where they share ideas, solve problems and make decisions together.",
-      "Only written examinations.",
-      "Lectures without any student participation."
+      "Individual competitions with no cooperation.",
+      "Lectures without any student participation.",
+      "Only written examinations."
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "'Students also participate in group discussions and class meetings where they share ideas, solve problems, and make decisions together.'",
      "gloss": "class meetings = اجتماعات الصف"
     },
     {
      "q": "What do employers often report about skills?",
      "choices": [
+      "Discipline is not important to employers.",
       "Technical knowledge can be taught relatively quickly, whereas core values take longer to develop.",
-      "Core values are learned in a week.",
       "Technical knowledge cannot be taught.",
-      "Discipline is not important to employers."
+      "Core values are learned in a week."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'Employers often report that technical knowledge can be taught relatively quickly, whereas core values such as discipline, teamwork, communication...' take time.",
      "gloss": "core values = القيم الأساسية"
     },
     {
      "q": "The word 'collaborate' means:",
      "choices": [
-      "work together to achieve a goal",
       "compete for a prize",
-      "study alone",
-      "give orders"
+      "give orders",
+      "work together to achieve a goal",
+      "study alone"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The vocabulary activity defines collaborate as 'work together to achieve a goal'.",
      "gloss": "collaborate = يتعاون"
     },
     {
      "q": "The word 'discipline' means:",
      "choices": [
-      "the ability to control one's behaviour and work responsibly",
-      "the study of a school subject",
+      "the wish to be famous",
       "a punishment given by a teacher",
-      "the wish to be famous"
+      "the study of a school subject",
+      "the ability to control one's behaviour and work responsibly"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines discipline as 'the ability to control one's behaviour and work responsibly'.",
      "gloss": "discipline = الانضباط"
     },
@@ -4665,9 +4665,9 @@
      "q": "The word 'relatively' means:",
      "choices": [
       "to a certain degree; not completely",
+      "with great anger",
       "in a very complete way",
-      "in a written record",
-      "with great anger"
+      "in a written record"
      ],
      "answer": 0,
      "explanation": "The vocabulary activity defines relatively as 'to a certain degree; not completely'.",
@@ -4676,12 +4676,12 @@
     {
      "q": "The word 'appreciation' means:",
      "choices": [
+      "punishment",
       "gratitude or thanks",
-      "criticism",
       "payment",
-      "punishment"
+      "criticism"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The vocabulary activity defines appreciation as 'gratitude or thanks', as in appreciating all forms of work.",
      "gloss": "appreciation = تقدير وامتنان"
     }
@@ -4704,24 +4704,24 @@
     {
      "q": "Why do employers value soft skills as much as technical skills?",
      "choices": [
-      "Because technical skills help people get jobs, while communication, teamwork, adaptability and responsibility help them succeed.",
+      "Because soft skills replace qualifications completely.",
       "Because soft skills are easier to test.",
-      "Because technical skills are no longer needed.",
-      "Because soft skills replace qualifications completely."
+      "Because technical skills help people get jobs, while communication, teamwork, adaptability and responsibility help them succeed.",
+      "Because technical skills are no longer needed."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Employers value soft skills because technical skills help people get jobs, while communication, teamwork, adaptability, and responsibility help them succeed, solve problems, and work effectively.'",
      "gloss": "soft skills = مهارات ناعمة"
     },
     {
      "q": "Why are employers looking for more than academic qualifications today?",
      "choices": [
-      "Because the modern workplace needs people who can communicate, cooperate, adapt and take responsibility.",
       "Because qualifications are illegal.",
       "Because exams are too easy.",
-      "Because they want fewer employees."
+      "Because they want fewer employees.",
+      "Because the modern workplace needs people who can communicate, cooperate, adapt and take responsibility."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The lesson's listening question asks exactly this, and the lesson opener explains that communication, teamwork, adaptability and responsibility are what help people succeed at work.",
      "gloss": "qualifications = مؤهلات"
     },
@@ -4729,9 +4729,9 @@
      "q": "What does the Egyptian-Japanese School model contribute?",
      "choices": [
       "Collaborative activities and classroom responsibilities that build employability skills.",
+      "Exams without any practical work.",
       "Longer holidays for students.",
-      "Abolition of technical subjects.",
-      "Exams without any practical work."
+      "Abolition of technical subjects."
      ],
      "answer": 0,
      "explanation": "The lesson asks how the EJS model helps students develop employability skills, and the unit shows it does so through collaborative activities and classroom responsibilities such as Cleaning Time.",
@@ -4742,8 +4742,8 @@
      "choices": [
       "Prepare students for exams only.",
       "Prepare students for both life and work.",
-      "Replace teachers with technology.",
-      "Focus only on technical knowledge."
+      "Focus only on technical knowledge.",
+      "Replace teachers with technology."
      ],
      "answer": 1,
      "explanation": "The listening task includes the statement 'Modern education aims to prepare students for both life and work', which the lesson supports.",
@@ -4752,12 +4752,12 @@
     {
      "q": "'Employability' means:",
      "choices": [
-      "the skills needed to gain and keep a job",
-      "the salary a worker receives",
       "the length of a training course",
+      "the salary a worker receives",
+      "the skills needed to gain and keep a job",
       "the number of jobs in a country"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The vocabulary activity defines employability as 'the skills needed to gain and keep a job'.",
      "gloss": "employability = قابلية التوظف"
     },
@@ -4766,44 +4766,44 @@
      "choices": [
       "skilled at exams",
       "trained in one job only",
-      "able to adjust to new situations",
-      "unwilling to change"
+      "unwilling to change",
+      "able to adjust to new situations"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "The vocabulary activity defines adaptable as 'able to adjust to new situations'.",
      "gloss": "adaptable = مرن وقابل للتكيف"
     },
     {
      "q": "'Academic qualifications' means:",
      "choices": [
-      "the salary expected after graduation",
-      "practical skills learned in a workshop",
       "certificates or degrees gained by completing courses or passing examinations",
-      "the ability to work in a team"
+      "the ability to work in a team",
+      "practical skills learned in a workshop",
+      "the salary expected after graduation"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "The vocabulary activity defines academic qualifications as 'certificates or degrees gained by completing courses or passing examinations'.",
      "gloss": "qualifications = مؤهلات دراسية"
     },
     {
      "q": "'Transition from school to work' means:",
      "choices": [
+      "training teachers for new jobs",
       "moving from education to employment",
-      "changing schools within the same city",
       "returning to study after retirement",
-      "training teachers for new jobs"
+      "changing schools within the same city"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The vocabulary activity defines transition from school to work as 'moving from education to employment'.",
      "gloss": "transition = انتقال"
     },
     {
      "q": "Complete the sentence: 'Students need support during the ............... .'",
      "choices": [
+      "employability",
       "adaptable",
-      "academic qualifications",
       "transition from school to work",
-      "employability"
+      "academic qualifications"
      ],
      "answer": 2,
      "explanation": "The vocabulary exercise completes it as: 'Students need support during the transition from school to work.'",
@@ -4813,11 +4813,11 @@
      "q": "Complete the sentence: 'Employees should be ............... because they often face changing conditions.'",
      "choices": [
       "qualification",
-      "adaptable",
+      "academic",
       "employability",
-      "academic"
+      "adaptable"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "The vocabulary exercise completes it as: 'Employees should be adaptable because they often face changing conditions.'",
      "gloss": "changing conditions = ظروف متغيرة"
     }
@@ -4854,33 +4854,33 @@
     {
      "q": "How do psychologists describe belonging?",
      "choices": [
-      "As a stage of childhood only.",
-      "As something that cannot be measured.",
       "As a luxury that only some people need.",
-      "As a basic human need, alongside food and shelter."
+      "As a basic human need, alongside food and shelter.",
+      "As a stage of childhood only.",
+      "As something that cannot be measured."
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "'Psychologists describe it as a basic human need, alongside food and shelter' and later 'not a luxury'.",
      "gloss": "basic human need = حاجة إنسانية أساسية"
     },
     {
      "q": "What happens to people who feel a sense of belonging?",
      "choices": [
-      "They stop caring about school.",
       "They avoid all risks.",
-      "They need more professional support.",
-      "They take more risks, recover faster from setbacks and report better mental and physical well-being."
+      "They stop caring about school.",
+      "They take more risks, recover faster from setbacks and report better mental and physical well-being.",
+      "They need more professional support."
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "'...people who feel a sense of belonging take more risks, recover faster from setbacks, and generally report better mental and physical well-being.'",
      "gloss": "setbacks = انتكاسات وإحباطات"
     },
     {
      "q": "How is belonging built, according to the writer?",
      "choices": [
+      "On the first day of school.",
       "Through exams and certificates.",
       "Through one big event.",
-      "On the first day of school.",
       "Slowly, through small and often unplanned moments."
      ],
      "answer": 3,
@@ -4891,8 +4891,8 @@
      "q": "How did the writer's belonging begin?",
      "choices": [
       "A classmate noticed a badly identified plant for a biology assignment and sat down to help.",
-      "A teacher praised the writer in front of the class.",
       "The writer joined the football team on the first day.",
+      "A teacher praised the writer in front of the class.",
       "The writer won a school prize."
      ],
      "answer": 0,
@@ -4902,10 +4902,10 @@
     {
      "q": "What did the writer mean by saying that conversation 'cracked open a door'?",
      "choices": [
-      "It ended the writer's problems completely.",
-      "It did not solve everything, but it made something new possible.",
       "It was a formal meeting with a counsellor.",
-      "It closed off any chance of friendship."
+      "It did not solve everything, but it made something new possible.",
+      "It closed off any chance of friendship.",
+      "It ended the writer's problems completely."
      ],
      "answer": 1,
      "explanation": "'That single conversation did not solve everything, but it cracked open a door', and the vocabulary list defines 'cracked open' as 'to make something possible to happen'.",
@@ -4914,24 +4914,24 @@
     {
      "q": "What happens to a student who feels unseen?",
      "choices": [
-      "They often stop raising their hand long before they stop caring about the subject.",
       "They usually become the best student in class.",
       "They always ask for help.",
+      "They often stop raising their hand long before they stop caring about the subject.",
       "They stop attending school immediately."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'...a student who feels unseen often stops raising their hand long before they stop caring about the subject.'",
      "gloss": "unseen = غير مرئي/غير ملحوظ"
     },
     {
      "q": "The word 'afterthought' means:",
      "choices": [
-      "something you think about and add later",
       "a very important plan",
+      "a feeling of safety",
       "a formal written exam",
-      "a feeling of safety"
+      "something you think about and add later"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines afterthought as 'something you think about and add later', as when the classmate asked about the old school 'almost as an afterthought'.",
      "gloss": "afterthought = فكرة لاحقة عارضة"
     },
@@ -4940,8 +4940,8 @@
      "choices": [
       "to stop taking part or pull back from a situation",
       "to join a group quickly",
-      "to speak loudly in class",
-      "to help another student"
+      "to help another student",
+      "to speak loudly in class"
      ],
      "answer": 0,
      "explanation": "The vocabulary activity defines withdraw as 'to stop taking part or pull back from a situation'.",
@@ -4950,12 +4950,12 @@
     {
      "q": "The word 'luxury' in 'belonging is a basic human need, not a luxury' means:",
      "choices": [
-      "a kind of school rule",
-      "something every person must have to survive",
       "a professional medical treatment",
-      "something expensive or special that is not necessary but makes life more enjoyable"
+      "something expensive or special that is not necessary but makes life more enjoyable",
+      "something every person must have to survive",
+      "a kind of school rule"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "The vocabulary activity defines luxury as 'something expensive or special that is not necessary, but that makes life more enjoyable' — the opposite of a basic need.",
      "gloss": "luxury = رفاهية"
     }
@@ -4979,94 +4979,94 @@
     {
      "q": "What is a 'growth relationship'?",
      "choices": [
-      "A relationship that actively helps a person become more capable, confident and resilient.",
-      "Any relationship that provides company.",
       "A relationship with a teacher only.",
-      "A relationship that ends after school."
+      "A relationship that ends after school.",
+      "A relationship that actively helps a person become more capable, confident and resilient.",
+      "Any relationship that provides company."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'A relationship that simply provides a person with company is valuable, but a growth relationship does more: it actively helps a person become more capable, confident, and resilient.'",
      "gloss": "resilient = مرن وقادر على التعافي"
     },
     {
      "q": "Who can you develop growth relationships with?",
      "choices": [
-      "Mentors, teachers, family members or even friends.",
       "Only professional counsellors.",
       "Only people older than you.",
-      "Only classmates of the same age."
+      "Only classmates of the same age.",
+      "Mentors, teachers, family members or even friends."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'These relationships can be developed with mentors, teachers, family members, or even friends.'",
      "gloss": "mentor = مرشد"
     },
     {
      "q": "What does the speaker say about peer relationships?",
      "choices": [
-      "They should be avoided in school.",
+      "They can be just as transformative as adult mentorship.",
       "They are less important than adult relationships.",
       "They only matter in childhood.",
-      "They can be just as transformative as adult mentorship."
+      "They should be avoided in school."
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "The lesson's JRE question quotes the speaker arguing that 'peer relationships can be just as transformative as adult mentorship'.",
      "gloss": "peer = من نفس السن أو المكانة"
     },
     {
      "q": "What should a good mentor do about mistakes?",
      "choices": [
-      "Ignore mistakes completely.",
-      "Punish every mistake severely.",
       "Protect the young person from ever making a mistake.",
-      "Allow for failure rather than preventing every mistake."
+      "Allow for failure rather than preventing every mistake.",
+      "Ignore mistakes completely.",
+      "Punish every mistake severely."
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "The lesson asks whether students agree that a good mentor should 'allow for failure' rather than prevent every mistake, and the listening task tests the opposite statement as false.",
      "gloss": "allow for failure = يسمح بالفشل والتعلم منه"
     },
     {
      "q": "What is described as more powerful than a single kind comment?",
      "choices": [
+      "Distance",
       "Convenience",
       "Consistency",
-      "Competition",
-      "Distance"
+      "Competition"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "The listening task includes the statement 'Consistency is described as more powerful than a single kind comment', which the speaker supports.",
      "gloss": "consistency = الاستمرار المنتظم"
     },
     {
      "q": "The word 'transformative' means:",
      "choices": [
-      "causing small temporary damage",
-      "causing a major, positive change in someone or something",
       "easy and convenient",
-      "relating to school exams"
+      "relating to school exams",
+      "causing small temporary damage",
+      "causing a major, positive change in someone or something"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "The vocabulary activity defines transformative as 'causing a major, positive change in someone or something'.",
      "gloss": "transformative = محوِّل وجذري"
     },
     {
      "q": "The word 'resilient' means:",
      "choices": [
-      "easily frightened",
       "able to recover quickly from difficulties",
-      "skilled at arguing",
-      "unwilling to change"
+      "easily frightened",
+      "unwilling to change",
+      "skilled at arguing"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "The vocabulary activity defines resilient as 'able to recover quickly from difficulties'.",
      "gloss": "resilient = سريع التعافي"
     },
     {
      "q": "The word 'mentor' means:",
      "choices": [
-      "a student of the same age",
-      "an experienced person who guides and supports someone less experienced",
       "a professional counsellor only",
-      "a person who marks exams"
+      "an experienced person who guides and supports someone less experienced",
+      "a person who marks exams",
+      "a student of the same age"
      ],
      "answer": 1,
      "explanation": "The vocabulary activity defines mentor as 'an experienced person who guides and supports someone less experienced'.",
@@ -5075,24 +5075,24 @@
     {
      "q": "Which sentence uses the causative form correctly?",
      "choices": [
-      "I had my CV checked before applying for the job.",
-      "I had my CV check before applying for the job.",
+      "I had my CV checking before applying for the job.",
       "I had check my CV before applying for the job.",
-      "I had my CV checking before applying for the job."
+      "I had my CV checked before applying for the job.",
+      "I had my CV check before applying for the job."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The grammar box explains have/get + object + past participle: 'I had my CV checked before applying for the job.'",
      "gloss": "causative = صيغة السببية"
     },
     {
      "q": "Which sentence is grammatically correct?",
      "choices": [
-      "Sara gets her laptop repair every year.",
+      "Sara gets her laptop repairing every year.",
       "Sara gets repaired her laptop every year.",
-      "Sara gets her laptop repaired every year.",
-      "Sara gets her laptop repairing every year."
+      "Sara gets her laptop repair every year.",
+      "Sara gets her laptop repaired every year."
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "The causative pattern is get + object + past participle, so 'Sara gets her laptop repaired every year' is correct.",
      "gloss": "past participle = اسم المفعول"
     }
@@ -5130,21 +5130,21 @@
      "q": "How does the Buddy Bench work?",
      "choices": [
       "A teacher announces the child's name to the class.",
+      "A child who feels left out simply sits down, and trained volunteer students approach and invite them to join an activity.",
       "Children compete for a place on the bench.",
-      "The child must write a letter asking for friends.",
-      "A child who feels left out simply sits down, and trained volunteer students approach and invite them to join an activity."
+      "The child must write a letter asking for friends."
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "'A child does not need to explain why they feel left out; they simply sit down, and the process does the rest. Volunteer students, trained to recognize the bench's signal, approach and invite them to join an activity.'",
      "gloss": "signal = إشارة"
     },
     {
      "q": "Why does the Buddy Bench work?",
      "choices": [
-      "Because it is painted in bright colours.",
       "Because teachers watch it all day.",
+      "Because it replaces all school activities.",
       "Because it removes the hardest step: asking for help.",
-      "Because it replaces all school activities."
+      "Because it is painted in bright colours."
      ],
      "answer": 2,
      "explanation": "'The Buddy Bench works because it removes the hardest step: asking for help.'",
@@ -5153,24 +5153,24 @@
     {
      "q": "What do teachers report after introducing the idea?",
      "choices": [
-      "A noticeable drop in playground isolation within a single semester.",
-      "That students stopped using the playground.",
       "A rise in the number of fights.",
-      "No change at all."
+      "That students stopped using the playground.",
+      "No change at all.",
+      "A noticeable drop in playground isolation within a single semester."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'Teachers who have introduced the idea report a noticeable drop in playground isolation within a single semester.'",
      "gloss": "isolation = العزلة"
     },
     {
      "q": "What does the text admit about the bench?",
      "choices": [
-      "It solves every case of exclusion.",
       "A bench alone cannot solve every case; some students need more structured professional support.",
+      "It makes professional support unnecessary.",
       "It works only in workplaces.",
-      "It makes professional support unnecessary."
+      "It solves every case of exclusion."
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "'Admittedly, a bench alone cannot solve every case of social exclusion, and some students need more structured professional support.'",
      "gloss": "structured = منظم"
     },
@@ -5189,24 +5189,24 @@
     {
      "q": "What is the idea behind the bench that has value far beyond the playground?",
      "choices": [
-      "That inclusion should require no explanation and no courage.",
-      "That benches should be painted in every school.",
       "That students should be trained as teachers.",
-      "That exclusion is a natural part of school life."
+      "That exclusion is a natural part of school life.",
+      "That inclusion should require no explanation and no courage.",
+      "That benches should be painted in every school."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Yet the idea behind it — that inclusion should require no explanation and no courage — has value far beyond the playground. Workplaces, universities, and online communities have since borrowed...'",
      "gloss": "beyond = أبعد من"
     },
     {
      "q": "Why can small acts of inclusion have a powerful effect on someone who feels left out?",
      "choices": [
-      "Because they send the message that the person is noticed and welcome without requiring them to explain or ask.",
-      "Because they cost a lot of money.",
+      "Because they replace friendships.",
       "Because they are organised by professionals.",
-      "Because they replace friendships."
+      "Because they cost a lot of money.",
+      "Because they send the message that the person is noticed and welcome without requiring them to explain or ask."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The lesson's inquiry question is answered by the text's explanation that the bench removes the need to ask for help and makes the child noticed and invited.",
      "gloss": "noticed = ملحوظ"
     },
@@ -5214,9 +5214,9 @@
      "q": "Why is quiet exclusion difficult to recognise?",
      "choices": [
       "Because the person may not say anything, so there is no complaint or obvious sign.",
-      "Because it is always written in a report.",
+      "Because teachers are not present.",
       "Because it always happens outside school.",
-      "Because teachers are not present."
+      "Because it is always written in a report."
      ],
      "answer": 0,
      "explanation": "The discussion question asks why quiet exclusion is difficult to recognise, and the lesson explains that children who feel left out may never explain why; the bench exists precisely because asking for help is the hardest step.",
@@ -5225,12 +5225,12 @@
     {
      "q": "What do the words 'volunteer students, trained to recognize the bench's signal' tell us?",
      "choices": [
-      "Students are punished if they ignore the bench.",
-      "The bench works automatically.",
       "Only teachers can help excluded students.",
-      "Students play an organised role in noticing and inviting others."
+      "Students play an organised role in noticing and inviting others.",
+      "The bench works automatically.",
+      "Students are punished if they ignore the bench."
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "The text describes 'Volunteer students, trained to recognize the bench's signal, approach and invite them to join an activity', which shows an organised student role in inclusion.",
      "gloss": "volunteer = متطوع"
     }
@@ -5254,10 +5254,10 @@
     {
      "q": "How did community support traditionally work, according to the lesson?",
      "choices": [
-      "Only through social media threads.",
+      "Through international organizations only.",
       "Through informal groups of three friends.",
       "Through official channels: local government offices, registered charities or religious institutions.",
-      "Through international organizations only."
+      "Only through social media threads."
      ],
      "answer": 2,
      "explanation": "'Traditionally, community support relies on official channels: local government offices, registered charities, or religious institutions.'",
@@ -5266,12 +5266,12 @@
     {
      "q": "What has social media changed?",
      "choices": [
-      "How quickly ordinary people can organize, document and mobilize support without waiting for a formal system.",
-      "It replaced all official aid completely.",
       "It made community support slower.",
-      "It stopped people from donating."
+      "It replaced all official aid completely.",
+      "It stopped people from donating.",
+      "How quickly ordinary people can organize, document and mobilize support without waiting for a formal system."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'Social media has changed how quickly ordinary people can organize, document, and mobilize support for one another, without waiting for a formal system to respond.'",
      "gloss": "mobilize = يحرّك ويجمع"
     },
@@ -5280,8 +5280,8 @@
      "choices": [
       "Three friends collecting donations from neighbours.",
       "A government programme.",
-      "A registered charity with paid staff.",
-      "A school project with 200 students."
+      "A school project with 200 students.",
+      "A registered charity with paid staff."
      ],
      "answer": 0,
      "explanation": "'What started as three friends collecting donations from neighbors has grown into a network of 200 volunteers across four governorates.'",
@@ -5290,12 +5290,12 @@
     {
      "q": "How is the network funded?",
      "choices": [
-      "Through local donation points and word of mouth; no government funding was involved.",
-      "By government grants.",
       "By international banks.",
-      "By school fees."
+      "Through local donation points and word of mouth; no government funding was involved.",
+      "By school fees.",
+      "By government grants."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'No government funding was involved; everything was organized through local donation points and word of mouth.'",
      "gloss": "word of mouth = كلام الناس والتناقل الشفهي"
     },
@@ -5303,55 +5303,55 @@
      "q": "What is the network's latest update?",
      "choices": [
       "Limiting help to one governorate.",
+      "Closing down after three years.",
       "Setting up a permanent local support fund so help reaches families faster, before a crisis rather than only after one.",
-      "Applying for government funding.",
-      "Closing down after three years."
+      "Applying for government funding."
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "'We are now setting up a permanent local support fund so that help can reach families faster next time, before a crisis, not only after one.'",
      "gloss": "permanent = دائم"
     },
     {
      "q": "'Civic engagement' means:",
      "choices": [
+      "work done only by government employees",
       "a law about social media",
-      "actions individuals take to participate in and improve their community",
       "money collected by charities",
-      "work done only by government employees"
+      "actions individuals take to participate in and improve their community"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "The media analysis table defines civic engagement as 'actions individuals take to participate in and improve their community'.",
      "gloss": "civic engagement = مشاركة مدنية"
     },
     {
      "q": "'Grassroots initiative' means:",
      "choices": [
-      "an international treaty",
-      "a company's marketing campaign",
       "a movement or effort organized by ordinary people, not official institutions",
-      "a project started by a ministry"
+      "a project started by a ministry",
+      "an international treaty",
+      "a company's marketing campaign"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "The media analysis table defines grassroots initiative as 'a movement or effort organized by ordinary people, not official institutions'.",
      "gloss": "grassroots = قاعدي وشعبي"
     },
     {
      "q": "'Mutual aid' means:",
      "choices": [
+      "a loan that must be repaid",
       "a system where community members support each other directly, without a middleman",
       "aid given only by the government",
-      "aid that requires official registration",
-      "a loan that must be repaid"
+      "aid that requires official registration"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The media analysis table defines mutual aid as 'a system where community members support each other directly, without a middleman'.",
      "gloss": "mutual aid = دعم متبادل"
     },
     {
      "q": "The word 'dramatically' means:",
      "choices": [
-      "in a written report",
       "in a private message",
+      "in a written report",
       "in a way that involves a big, noticeable change",
       "in a very slow way"
      ],
@@ -5362,12 +5362,12 @@
     {
      "q": "The word 'respond' means:",
      "choices": [
-      "to react or reply to a situation, often with help or action",
       "to donate money only",
       "to close an account",
-      "to ignore a request"
+      "to ignore a request",
+      "to react or reply to a situation, often with help or action"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines respond as 'to react or reply to a situation, often with help or action'.",
      "gloss": "respond = يستجيب"
     }
@@ -5392,48 +5392,48 @@
     {
      "q": "What is the main idea of 'Hidden Cost of a Click'?",
      "choices": [
-      "Returned items are always resold.",
       "The convenience of a click hides real environmental and labour costs that the price rarely reflects.",
-      "Delivery vans are the only environmental problem.",
-      "Online shopping is always cheaper than shops."
+      "Returned items are always resold.",
+      "Online shopping is always cheaper than shops.",
+      "Delivery vans are the only environmental problem."
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "'Behind that convenience, however, sits a long and mostly invisible chain of resources, labor, and emissions that the price on the screen rarely reflects.'",
      "gloss": "invisible = غير مرئي؛ emissions = انبعاثات"
     },
     {
      "q": "What does the text say about a warehouse worker's shift?",
      "choices": [
+      "They never leave one room.",
       "They may walk many kilometers across a fulfillment centre floor during a single shift.",
       "They work entirely by machine.",
-      "They never leave one room.",
       "They only pack one order a day."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'A warehouse worker locates the item, often walking many kilometers across a fulfillment center floor during a single shift.'",
      "gloss": "fulfillment center = مستودع تجهيز الطلبات"
     },
     {
      "q": "Why are items often packed in boxes much larger than the product?",
      "choices": [
-      "Because large boxes are cheaper to recycle.",
-      "Because that size was available in stock.",
       "Because the product must be protected from water.",
-      "Because customers prefer large boxes."
+      "Because customers prefer large boxes.",
+      "Because that size was available in stock.",
+      "Because large boxes are cheaper to recycle."
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "'...before it is packed into a box sized for a much larger product simply because that size was available in stock.'",
      "gloss": "in stock = متوفر بالمخزن"
     },
     {
      "q": "What does the text say about delivery vans?",
      "choices": [
-      "A van may deliver only a handful of items to a single street and repeat the same half-empty route the next day.",
-      "Vans are always completely full.",
       "Vans deliver to many streets in one efficient route.",
-      "Vans are not part of the cost."
+      "Vans are always completely full.",
+      "Vans are not part of the cost.",
+      "A van may deliver only a handful of items to a single street and repeat the same half-empty route the next day."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'The parcel is then loaded onto a van that may deliver only a handful of items to a single street, repeating the same half-empty route the following day.'",
      "gloss": "half-empty = نصف فارغة"
     },
@@ -5454,8 +5454,8 @@
      "choices": [
       "Banning online shopping completely.",
       "Slower delivery options, consolidated orders and clearer return policies, if customers see the real cost.",
-      "Removing all return options.",
-      "Increasing the number of deliveries per day."
+      "Increasing the number of deliveries per day.",
+      "Removing all return options."
      ],
      "answer": 1,
      "explanation": "'Consumer researchers argue that simple changes, slower delivery options, consolidated orders, and clearer return policies could make a measurable difference, provided customers are shown the real cost rather than only the price.'",
@@ -5464,20 +5464,20 @@
     {
      "q": "The word 'convenience' means:",
      "choices": [
+      "the cost of delivery",
       "a type of warehouse",
       "the quality of being easy, quick or effortless to use",
-      "the amount of packaging",
-      "the cost of delivery"
+      "the amount of packaging"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "The vocabulary activity defines convenience as 'the quality of being easy, quick, or effortless to use'.",
      "gloss": "convenience = سهولة وراحة"
     },
     {
      "q": "The word 'emissions' means:",
      "choices": [
-      "the process of packing boxes",
       "the cost of a product",
+      "the process of packing boxes",
       "the return of an item",
       "the release of gases or substances into the air, often linked to pollution"
      ],
@@ -5488,24 +5488,24 @@
     {
      "q": "The word 'landfill' means:",
      "choices": [
-      "a shop that sells returned items",
       "a site where waste is buried or dumped",
+      "a warehouse for online orders",
       "a delivery route",
-      "a warehouse for online orders"
+      "a shop that sells returned items"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "The vocabulary activity defines landfill as 'a site where waste is buried or dumped'.",
      "gloss": "landfill = مكب نفايات"
     },
     {
      "q": "The word 'informed' means:",
      "choices": [
-      "having ordered online before",
       "having paid for a product",
       "having enough accurate knowledge to make a sensible decision",
+      "having ordered online before",
       "having returned an item"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "The vocabulary activity defines informed as 'having enough accurate knowledge to make a sensible decision'.",
      "gloss": "informed = على علم"
     }
@@ -5531,24 +5531,24 @@
     {
      "q": "What is the difference between buying for personal use and buying for an audience?",
      "choices": [
-      "Buying for use satisfies a need, while buying for an audience is shaped by the anticipated reaction of people online.",
-      "Buying for use happens only in shops.",
+      "Buying for an audience is always cheaper.",
       "There is no difference between them.",
-      "Buying for an audience is always cheaper."
+      "Buying for use satisfies a need, while buying for an audience is shaped by the anticipated reaction of people online.",
+      "Buying for use happens only in shops."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "'Some purchases satisfy a need; others satisfy an audience. Validation-driven buying describes spending shaped less by usefulness than by the anticipated reaction of people watching online.'",
      "gloss": "validation-driven = بدافع التحقق من الآخرين"
     },
     {
      "q": "Why does the speaker say influencer marketing arrives 'disguised as friendship rather than as a sale'?",
      "choices": [
+      "Because friendship and marketing are the same thing.",
       "Because adverts are always more honest.",
-      "Because followers trust a person they feel close to more than a company, so the sale is hidden inside a friendly relationship.",
       "Because influencers do not sell anything.",
-      "Because friendship and marketing are the same thing."
+      "Because followers trust a person they feel close to more than a company, so the sale is hidden inside a friendly relationship."
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "The lesson's JRE question quotes the speaker making this argument, and asks students to show how influencer marketing can be more persuasive than a traditional advert.",
      "gloss": "disguised = متنكر"
     },
@@ -5557,8 +5557,8 @@
      "choices": [
       "They release a small amount of dopamine.",
       "They have no effect on the brain.",
-      "They reduce anxiety completely.",
-      "They are illegal for teenagers."
+      "They are illegal for teenagers.",
+      "They reduce anxiety completely."
      ],
      "answer": 0,
      "explanation": "The listening task includes the statement 'Likes and comments release a small amount of dopamine, according to the text', which the material supports.",
@@ -5567,32 +5567,32 @@
     {
      "q": "What does the lesson say about anxiety linked to posting?",
      "choices": [
-      "Surveys show anxiety linked to posting among young social media users.",
       "Posting never causes anxiety.",
-      "Anxiety has disappeared among young users.",
-      "Only adults feel anxiety about posting."
+      "Surveys show anxiety linked to posting among young social media users.",
+      "Only adults feel anxiety about posting.",
+      "Anxiety has disappeared among young users."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "The lesson's listening statements ask students to judge the claim that anxiety linked to posting is decreasing; the lesson's surveys point to anxiety linked to posting among young users.",
      "gloss": "anxiety = قلق"
     },
     {
      "q": "What happens to some purchases once their post is replaced?",
      "choices": [
-      "They are never mentioned again.",
       "They are returned to the shop.",
-      "They become more valuable.",
-      "They are given to a friend."
+      "They are given to a friend.",
+      "They are never mentioned again.",
+      "They become more valuable."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The lesson's listening statement notes that 'some purchases are never mentioned again once their post is replaced', which points to buying for the audience rather than the item.",
      "gloss": "replaced = يُستبدل"
     },
     {
      "q": "The word 'anticipated' means:",
      "choices": [
-      "hidden from view",
       "forgotten completely",
+      "hidden from view",
       "paid in advance",
       "expected before it happens"
      ],
@@ -5603,48 +5603,48 @@
     {
      "q": "The word 'implicit' means:",
      "choices": [
-      "written in a formal contract",
-      "completely untrue",
       "suggested or understood without being directly stated",
-      "said very loudly"
+      "written in a formal contract",
+      "said very loudly",
+      "completely untrue"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "The vocabulary activity defines implicit as 'suggested or understood without being directly stated'.",
      "gloss": "implicit = ضمني"
     },
     {
      "q": "The word 'persuasive' means:",
      "choices": [
-      "extremely expensive",
       "difficult to understand",
       "able to convince someone to believe or do something",
-      "easy to ignore"
+      "easy to ignore",
+      "extremely expensive"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "The vocabulary activity defines persuasive as 'able to convince someone to believe or do something'.",
      "gloss": "persuasive = مقنع"
     },
     {
      "q": "Which sentence is correct?",
      "choices": [
-      "She believes that likes measure success.",
+      "She is believe that likes measure success.",
       "She is believing that likes measure success.",
-      "She believing that likes measure success.",
-      "She is believe that likes measure success."
+      "She believes that likes measure success.",
+      "She believing that likes measure success."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The grammar box explains that stative verbs such as 'believe' are not normally used in continuous forms: 'She believes that likes measure success.'",
      "gloss": "stative verb = فعل حال"
     },
     {
-     "q": "Which sentence is correct?",
+     "q": "Which sentence uses 'want' correctly?",
      "choices": [
-      "I want new shoes.",
-      "I am wanting new shoes.",
       "I am want new shoes.",
-      "I wanting new shoes."
+      "I wanting new shoes.",
+      "I am wanting new shoes.",
+      "I want new shoes."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The grammar box gives this as the common mistake: 'Incorrect: I am wanting new shoes. Correct: I want new shoes.'",
      "gloss": "want = فعل حال لا يستمر"
     }
@@ -5670,8 +5670,8 @@
      "q": "What is the main idea of 'The True Price of Fast Fashion'?",
      "choices": [
       "A cheap price tag hides the water, labour and waste behind a garment, and fast fashion depends on that silence.",
-      "Cheap clothes are always good value.",
       "Recycling solves all clothing waste.",
+      "Cheap clothes are always good value.",
       "Consumers alone are responsible for fast fashion."
      ],
      "answer": 0,
@@ -5681,48 +5681,48 @@
     {
      "q": "How long does the average fast-fashion item last, according to industry data?",
      "choices": [
-      "Seven to ten wears.",
       "Two to three years.",
-      "Fifty wears.",
-      "It is never discarded."
+      "Seven to ten wears.",
+      "It is never discarded.",
+      "Fifty wears."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'Fast fashion is designed to be worn only a handful of times before a new trend replaces it; industry data suggest the average item is discarded after just seven to ten wears.'",
      "gloss": "discarded = يتم التخلص منها"
     },
     {
      "q": "Why is modern clothing difficult to recycle?",
      "choices": [
+      "Because it is made only of cotton.",
       "Because recycling clothing is illegal.",
       "Because most of it blends synthetic fibres with natural ones.",
-      "Because it is too expensive to collect.",
-      "Because it is made only of cotton."
+      "Because it is too expensive to collect."
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "'Because most modern clothing blends synthetic fibers with natural ones, it cannot easily be recycled.'",
      "gloss": "synthetic = صناعي؛ blend = خلط"
     },
     {
      "q": "What happens to much of the discarded clothing?",
      "choices": [
-      "It is incinerated or shipped to landfill sites in countries far from where it was purchased.",
-      "It is all resold in the same country.",
+      "It is turned into new cotton.",
       "It is returned to the factories for repair.",
-      "It is turned into new cotton."
+      "It is all resold in the same country.",
+      "It is incinerated or shipped to landfill sites in countries far from where it was purchased."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "'...an enormous volume ends up being incinerated or shipped to landfill sites in countries far from where it was originally purchased.'",
      "gloss": "incinerated = يتم حرقها"
     },
     {
      "q": "What is 'greenwashing'?",
      "choices": [
-      "Paying workers a fair wage.",
       "Advertising small 'sustainable' lines while the core business model stays unchanged.",
       "Recycling cotton into new shirts.",
-      "Washing clothes in an environmentally friendly way."
+      "Washing clothes in an environmentally friendly way.",
+      "Paying workers a fair wage."
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "'...these lines often represent a small fraction of total production, allowing a company to appear responsible while its core business model remains unchanged, a practice increasingly referred to as greenwashing.'",
      "gloss": "greenwashing = ادعاء الاستدامة"
     },
@@ -5730,31 +5730,31 @@
      "q": "What does the text say about responsibility?",
      "choices": [
       "Consumers are entirely responsible.",
+      "It does not claim the consumer bears sole responsibility.",
       "Governments are the only responsible party.",
-      "Companies bear no responsibility at all.",
-      "It does not claim the consumer bears sole responsibility."
+      "Companies bear no responsibility at all."
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "'None of this means a consumer bears sole responsibility for...' — the text explicitly avoids blaming consumers alone.",
      "gloss": "sole responsibility = المسئولية الوحيدة"
     },
     {
      "q": "What does the inquiry question ask about a cheap T-shirt?",
      "choices": [
-      "What hidden costs are involved in producing it.",
-      "Which shop sells it cheapest.",
       "How many colours it comes in.",
+      "Which shop sells it cheapest.",
+      "What hidden costs are involved in producing it.",
       "Which country designed it."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The lesson's inquiry question is: 'What hidden costs are involved in producing a cheap T-shirt?'",
      "gloss": "hidden costs = تكاليف خفية"
     },
     {
      "q": "Why might a very low price be a warning sign rather than good news?",
      "choices": [
-      "Because cheap clothes are always badly designed.",
       "Because shops lose money on purpose.",
+      "Because cheap clothes are always badly designed.",
       "Because low prices mean the item is used.",
       "Because someone or something else may be paying the real cost, such as workers or the environment."
      ],
@@ -5765,24 +5765,24 @@
     {
      "q": "What does the lesson's debate ask partners to agree on?",
      "choices": [
-      "That returns should be banned completely.",
-      "That shops should raise all prices.",
       "One fair return policy that could work for both sides.",
+      "That shops should raise all prices.",
+      "That returns should be banned completely.",
       "That customers should never return items."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "The structured debate asks both partners to 'agree on ONE fair return policy that could work for both sides'.",
      "gloss": "return policy = سياسة الإرجاع"
     },
     {
      "q": "Which of these best describes the text's position on consumers and companies?",
      "choices": [
-      "Nobody is responsible for fast fashion.",
-      "Only consumers can change fast fashion.",
+      "Only companies can change fast fashion.",
       "Responsibility is shared: the text asks how far consumers should be held responsible and how far it rests with companies.",
-      "Only companies can change fast fashion."
+      "Only consumers can change fast fashion.",
+      "Nobody is responsible for fast fashion."
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "The lesson's JRE question frames it exactly this way: 'To what extent should consumers be held responsible... and to what extent should this responsibility rest with companies?'",
      "gloss": "responsibility rests with = المسئولية تقع على"
     }
@@ -5831,24 +5831,24 @@
     {
      "q": "What do visitors get at the repair event?",
      "choices": [
+      "Every attempt is free and they learn basic repair skills while they wait, though no item is guaranteed to be fixed.",
       "A new product instead of the broken one.",
       "A paid course in repair.",
-      "Every attempt is free and they learn basic repair skills while they wait, though no item is guaranteed to be fixed.",
       "A guarantee that everything will be repaired."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "'No item is guaranteed to be fixed, but every attempt is free, and visitors learn basic repair skills while they wait.'",
      "gloss": "guaranteed = مضمون"
     },
     {
      "q": "What is the network's latest step?",
      "choices": [
-      "Partnering with two local schools to run repair workshops for students.",
-      "Closing the monthly event.",
       "Charging for repairs.",
-      "Opening a factory to make new items."
+      "Partnering with two local schools to run repair workshops for students.",
+      "Opening a factory to make new items.",
+      "Closing the monthly event."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'We are now partnering with two local schools to run repair workshops for students, so the next generation grows up assuming broken things get fixed, not replaced.'",
      "gloss": "workshops = ورش عمل"
     },
@@ -5857,22 +5857,22 @@
      "choices": [
       "It forces people to pay for help.",
       "It replaces the need for neighbours.",
-      "It makes everyone buy the same tools.",
-      "People bring items, share skills and wait together, so the repair becomes a shared social activity, not just a saved object."
+      "People bring items, share skills and wait together, so the repair becomes a shared social activity, not just a saved object.",
+      "It makes everyone buy the same tools."
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "The lesson's JRE question asks how the thread shows that repairing builds community connections, and the thread describes volunteer menders, free attempts and visitors learning skills while they wait.",
      "gloss": "connections = روابط"
     },
     {
      "q": "'Mindful consumption' means:",
      "choices": [
+      "buying only the cheapest products",
       "buying as much as possible",
-      "making purchasing decisions based on awareness of their wider impact",
       "never buying anything at all",
-      "buying only the cheapest products"
+      "making purchasing decisions based on awareness of their wider impact"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "The media analysis table defines mindful consumption as 'making purchasing decisions based on awareness of their wider impact'.",
      "gloss": "mindful = واعٍ"
     },
@@ -5880,8 +5880,8 @@
      "q": "'Simple living' means:",
      "choices": [
       "a lifestyle focused on owning fewer, more intentionally chosen possessions",
-      "a lifestyle with no possessions at all",
       "living in the countryside only",
+      "a lifestyle with no possessions at all",
       "buying new things every week"
      ],
      "answer": 0,
@@ -5891,20 +5891,20 @@
     {
      "q": "A 'swap event' is:",
      "choices": [
-      "a workshop for repairing machines",
-      "a sale with very low prices",
       "a competition between shops",
-      "a gathering where people exchange belongings instead of buying new ones"
+      "a gathering where people exchange belongings instead of buying new ones",
+      "a sale with very low prices",
+      "a workshop for repairing machines"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "The media analysis table defines a swap event as 'a gathering where people exchange belongings instead of buying new ones'.",
      "gloss": "swap = تبادل"
     },
     {
      "q": "What is a 'circular economy'?",
      "choices": [
-      "An economy based only on buying new products.",
       "An economy with no factories.",
+      "An economy based only on buying new products.",
       "An economy that keeps materials in use through repair, reuse and sharing rather than disposal.",
       "An economy that exports all its waste."
      ],
@@ -5915,12 +5915,12 @@
     {
      "q": "The word 'informal' in this unit means:",
      "choices": [
-      "not part of an official or formally organized system",
       "extremely formal and official",
+      "paid for by the government",
       "written in a contract",
-      "paid for by the government"
+      "not part of an official or formally organized system"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "The vocabulary activity defines informal as 'not part of an official or formally organized system', which describes grassroots repair and swap networks.",
      "gloss": "informal = غير رسمي"
     }
@@ -5930,11 +5930,13 @@
    "id": "eng2-rev-c",
    "unit": "Consolidation Review C",
    "title": "Consolidation Review C — Unit 6: The Space We Share",
-   "explain": "مراجعة الوحدة السادسة، متجمعة من تمارين الكتاب نفسها: مفردات الدرس (livelihood, compromise, staggering, stopover, enforcement, corridor, poaching, legitimate) وأسئلة الفهم، وقاعدة الكلام المنقول (reported speech) اللي اتشرحت في الدرس الأول. كل سؤال هنا له إجابة محددة في الكتاب.",
+   "explain": "مراجعة الوحدة السادسة، متجمعة من تمارين الكتاب نفسها لكن بصياغة وأسئلة مختلفة عن أسئلة الدروس: مفردات (livelihood, campaign, outlasts, vegetation, engagement, indefinitely)، وقاعدة الكلام المنقول (reported speech) في الأفعال الناقصة والأسئلة، وسؤال فهم على قصة نور. مفيش سؤال مكرر حرفيا من درس.",
    "points": [
-    "Shared resources need negotiated governance, not absolute control: no single country can protect a migrating species alone.",
-    "Reported speech: say + clause, tell + person + clause; yes/no questions take if or whether; no backshift for general facts.",
-    "Vocabulary: livelihood = a person's way of earning money; compromise = an agreement where each side gives up part of what it wanted; staggering = extremely impressive in scale; stopover = a short rest or stop; enforcement = making sure people follow rules; corridor = a route allowing animals to move safely between habitats; poaching = illegal hunting; legitimate = allowed by law."
+    "Vocabulary: livelihood = a person's way of earning money; campaign = an organized series of actions with a social or political goal; outlasts = continues to exist longer than something else; vegetation = plants growing in a particular area; engagement = active involvement; indefinitely = without a fixed end point.",
+    "Reported speech moves the verb one step back: will becomes would, can becomes could.",
+    "Say is not followed directly by a person (say to somebody), while tell must be followed by a person.",
+    "Reported wh-questions keep statement word order: 'Nada asked Dina what her favourite hobby was.'",
+    "Nour insists she has not solved the wider problem because marine plastic continues to arrive on the same beaches."
    ],
    "questions": [
     {
@@ -5946,116 +5948,116 @@
       "A public campaign organized by volunteers."
      ],
      "answer": 0,
-     "explanation": "This is a vocabulary item in the book's consolidation review: livelihood means a person's way of earning money to support themselves.",
+     "explanation": "Unit 6's review vocabulary: livelihood means a person's way of earning money to support themselves.",
      "gloss": "livelihood = مصدر الرزق"
     },
     {
-     "q": "After several meetings, the farmers and conservationists reached a compromise. What does 'compromise' mean here?",
+     "q": "The word 'campaign' in Nour's story means:",
      "choices": [
-      "An agreement in which each side gives up part of what it wanted.",
-      "A decision made by one side without discussion.",
-      "A delay caused by a lack of information.",
-      "A law that completely prohibits an activity."
-     ],
-     "answer": 0,
-     "explanation": "The review defines compromise as an agreement in which each side gives up part of what it wanted, as the unit's Nour story shows with the fishermen.",
-     "gloss": "compromise = حل وسط"
-    },
-    {
-     "q": "The word 'staggering' means:",
-     "choices": [
-      "extremely impressive or surprising in scale",
-      "very small in size",
-      "carefully measured",
-      "legally approved"
-     ],
-     "answer": 0,
-     "explanation": "Unit 6's vocabulary activity defines staggering as 'extremely impressive or surprising in scale'.",
-     "gloss": "staggering = مذهل الحجم"
-    },
-    {
-     "q": "The word 'stopover' means:",
-     "choices": [
-      "a short rest or stop",
-      "a final destination",
-      "a wetland plant",
-      "an international law"
-     ],
-     "answer": 0,
-     "explanation": "Unit 6's vocabulary activity defines stopover as 'a short rest or stop', used for a migrating bird's resting place.",
-     "gloss": "stopover = محطة توقف"
-    },
-    {
-     "q": "The word 'enforcement' means:",
-     "choices": [
-      "making sure people follow rules or laws",
-      "counting migrating birds",
-      "making a law for the first time",
-      "paying for conservation"
-     ],
-     "answer": 0,
-     "explanation": "Unit 6's vocabulary activity defines enforcement as 'making sure people follow rules or laws', and the text notes that enforcement of international agreements varies enormously.",
-     "gloss": "enforcement = إنفاذ"
-    },
-    {
-     "q": "A 'corridor' in Unit 6 means:",
-     "choices": [
-      "a route or strip of land that allows animals to move safely between habitats",
-      "a wall around a reserve",
-      "a building where animals are kept",
-      "a fence protecting a farm"
-     ],
-     "answer": 0,
-     "explanation": "Unit 6's vocabulary activity defines corridor as 'a route or strip of land that allows animals to move safely between habitats'.",
-     "gloss": "corridor = ممر"
-    },
-    {
-     "q": "The word 'poaching' means:",
-     "choices": [
-      "feeding animals in a reserve",
-      "illegal hunting or capturing of wild animals",
-      "studying animals in the wild",
-      "moving animals to a new habitat"
+      "a short holiday by the sea",
+      "an organized series of actions with a specific social or political goal",
+      "a single social media photograph",
+      "a type of fishing net"
      ],
      "answer": 1,
-     "explanation": "Unit 6's vocabulary activity defines poaching as 'illegal hunting or capturing of wild animals'.",
-     "gloss": "poaching = صيد غير قانوني"
+     "explanation": "Unit 6's vocabulary activity defines campaign as 'an organized series of actions with a specific social or political goal'.",
+     "gloss": "campaign = حملة"
     },
     {
-     "q": "Which sentence reports the conservationist's words correctly?",
+     "q": "The word 'outlasts' means:",
      "choices": [
-      "The conservationist said to depend on wetlands.",
-      "The conservationist told that migratory birds depend on wetlands.",
-      "The conservationist said that migratory birds depended on wetlands being ended.",
-      "The conservationist said that migratory birds depend on wetlands."
+      "repeats exactly the same action",
+      "costs more than something else",
+      "continues to exist for longer than something else",
+      "ends more quickly than something else"
+     ],
+     "answer": 2,
+     "explanation": "Unit 6's vocabulary activity defines outlasts as 'continues to exist for longer than something else', as in something that outlasts the anger that started it.",
+     "gloss": "outlasts = يعيش أطول من"
+    },
+    {
+     "q": "The word 'vegetation' means:",
+     "choices": [
+      "the edge of a coastline",
+      "illegal hunting of animals",
+      "a route animals use to move",
+      "plants growing in a particular area"
      ],
      "answer": 3,
-     "explanation": "Unit 6's grammar box: no backshift is needed for a general fact, and 'tell' must be followed by a person.",
-     "gloss": "backshift = إرجاع الزمن"
+     "explanation": "Unit 6's vocabulary activity defines vegetation as 'plants growing in a particular area'.",
+     "gloss": "vegetation = نباتات"
     },
     {
-     "q": "Choose the correct reported question.",
+     "q": "The word 'engagement' means:",
      "choices": [
-      "Ali asked if had I finished my homework.",
-      "Ali asked if I had finished my homework.",
-      "Ali asked if I have finished my homework.",
-      "Ali asked if did I finish my homework."
-     ],
-     "answer": 1,
-     "explanation": "Yes/No questions are reported with if or whether, normal word order and one step back in tense.",
-     "gloss": "reported question = سؤال منقول"
-    },
-    {
-     "q": "Why can no single country protect a migratory species alone?",
-     "choices": [
-      "Because a wetland preserved in one country does not help a bird that starves at a stopover in another.",
-      "Because birds fly too high to be counted.",
-      "Because international law forbids national reserves.",
-      "Because migratory birds belong to no continent."
+      "active involvement or participation in something",
+      "a fixed end point in time",
+      "a type of measurement",
+      "the amount of money raised"
      ],
      "answer": 0,
-     "explanation": "Unit 6's reading states that 'a wetland perfectly preserved in one country doesn't really help a bird that starves during a stopover in another'.",
-     "gloss": "migratory = مهاجر"
+     "explanation": "Unit 6's vocabulary activity defines engagement as 'active involvement or participation in something'.",
+     "gloss": "engagement = مشاركة وانخراط"
+    },
+    {
+     "q": "The word 'indefinitely' means:",
+     "choices": [
+      "for a very short period",
+      "without any fixed end point in time",
+      "with complete accuracy",
+      "by one person alone"
+     ],
+     "answer": 1,
+     "explanation": "Unit 6's vocabulary activity defines indefinitely as 'without any fixed end point in time'.",
+     "gloss": "indefinitely = إلى أجل غير مسمى"
+    },
+    {
+     "q": "'We will lose our income,' the farmers said. Choose the correct report:",
+     "choices": [
+      "The farmers told that they would lose their income.",
+      "The farmers said that they lose their income.",
+      "The farmers said that they would lose their income.",
+      "The farmers said that they will lose our income."
+     ],
+     "answer": 2,
+     "explanation": "In reported speech 'will' moves one step back to 'would', and 'tell' needs a person: 'The farmers said that they would lose their income.'",
+     "gloss": "will → would"
+    },
+    {
+     "q": "Which sentence uses 'tell' correctly?",
+     "choices": [
+      "The officer told to the farmer that he needed more land.",
+      "The officer told that the farmer needed more land.",
+      "The officer told that he needed more land to the farmer.",
+      "The officer told the farmer that he needed more land."
+     ],
+     "answer": 3,
+     "explanation": "Unit 6's grammar box explains that tell must be followed by a person: 'The officer told the farmer that he needed more land.'",
+     "gloss": "tell + person = يخبر شخصا"
+    },
+    {
+     "q": "'What's your favourite hobby?' Nada asked Dina. Choose the correct report:",
+     "choices": [
+      "Nada asked Dina what her favourite hobby was.",
+      "Nada asked Dina what was her favourite hobby.",
+      "Nada asked Dina what is your favourite hobby.",
+      "Nada asked Dina what her favourite hobby is?"
+     ],
+     "answer": 0,
+     "explanation": "Reported wh-questions keep statement word order and move the verb one step back: 'Nada asked Dina what her favourite hobby was.'",
+     "gloss": "reported wh-question = سؤال منقول بأداة استفهام"
+    },
+    {
+     "q": "Why does Nour insist that she has not solved the wider problem?",
+     "choices": [
+      "Because she stopped organising cleanups after one year.",
+      "Because marine plastic continues to arrive on the same beaches regardless of how many cleanups she organises.",
+      "Because the local hotels stopped supporting her.",
+      "Because the fishermen refused her fund."
+     ],
+     "answer": 1,
+     "explanation": "Unit 6's reading states that 'marine plastic continues to arrive on the same beaches regardless of how many cleanups she organizes'.",
+     "gloss": "regardless = بغض النظر عن"
     }
    ]
   },
@@ -6075,60 +6077,60 @@
     {
      "q": "The number of small requests gradually accumulated until Mariam needed a clear system. What does 'accumulated' mean here?",
      "choices": [
-      "Built up gradually over time.",
       "Were divided equally.",
       "Disappeared without warning.",
+      "Built up gradually over time.",
       "Became less valuable."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "Consolidation Review D defines accumulated as 'built up gradually over time'.",
      "gloss": "accumulated = تراكم"
     },
     {
      "q": "Career researchers warn that turning a hobby into paid work can drain the joy from it. What does 'drain' mean here?",
      "choices": [
-      "Increase something quickly.",
+      "Measure something accurately.",
       "Share something with a group.",
-      "Remove or reduce something gradually.",
-      "Measure something accurately."
+      "Increase something quickly.",
+      "Remove or reduce something gradually."
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "Consolidation Review D defines drain as 'remove or reduce something gradually'.",
      "gloss": "drain = يستنزف"
     },
     {
      "q": "Salma improved through consistency: a short time every day instead of many hours once a month. Which word is closest in meaning to 'consistency'?",
      "choices": [
-      "Difficulty",
       "Regularity",
       "Completion",
+      "Difficulty",
       "Intensity"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "Consolidation Review D gives 'regularity' as the closest meaning of consistency in this context.",
      "gloss": "regularity = الانتظام"
     },
     {
      "q": "A list of people waiting for a service or product is called a:",
      "choices": [
-      "Waiting list",
       "Career pathway",
+      "Waiting list",
       "Labour market",
       "Work-life balance"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "Consolidation Review D defines this as a waiting list, which Mariam's cake business had.",
      "gloss": "waiting list = قائمة انتظار"
     },
     {
      "q": "To be able to adjust successfully to new situations means you are:",
      "choices": [
-      "Adaptable",
-      "Ambitious",
       "Hospitable",
+      "Ambitious",
+      "Adaptable",
       "Economic"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "Consolidation Review D defines this quality as adaptable.",
      "gloss": "adaptable = مرن"
     },
@@ -6148,9 +6150,9 @@
      "q": "Mariam ............... think of baking as paid work; she originally did it only for fun.",
      "choices": [
       "didn't use to",
+      "didn't used to",
       "wouldn't used to",
-      "wasn't use to",
-      "didn't used to"
+      "wasn't use to"
      ],
      "answer": 0,
      "explanation": "The negative past habit form is 'didn't use to + verb', as Consolidation Review D shows.",
@@ -6159,24 +6161,24 @@
     {
      "q": "When Hassan first ran the chess club, he ............... arrive early every Thursday to prepare the boards.",
      "choices": [
-      "would",
       "is used to",
-      "used",
-      "would to"
+      "would",
+      "would to",
+      "used"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "'Would + verb' describes a repeated past action, so 'he would arrive early every Thursday' is correct.",
      "gloss": "would + verb = عادة متكررة في الماضي"
     },
     {
      "q": "Many vocational schools ............... stronger links with employers this year.",
      "choices": [
-      "developed now",
-      "are developing",
+      "develops",
       "is developed",
-      "develops"
+      "are developing",
+      "developed now"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "The present continuous describes a current trend: 'are developing'.",
      "gloss": "present continuous = المضارع المستمر"
     },
@@ -6184,11 +6186,11 @@
      "q": "Which sentence is most appropriate in a formal recommendation report?",
      "choices": [
       "I think this idea is really cool and fun.",
+      "You must change the programme immediately.",
       "Why has nobody fixed this problem yet?",
-      "It is recommended that the school introduce a weekly skills workshop.",
-      "You must change the programme immediately."
+      "It is recommended that the school introduce a weekly skills workshop."
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "Consolidation Review D gives this as the appropriate formal phrasing: 'It is recommended that the school introduce a weekly skills workshop.'",
      "gloss": "recommendation report = تقرير توصية"
     }
@@ -6212,36 +6214,36 @@
     {
      "q": "A sense of belonging often develops gradually through small, repeated moments of welcome. What does 'gradually' mean here?",
      "choices": [
+      "Slowly over a period of time.",
       "Suddenly and without warning.",
       "Completely and permanently.",
-      "Secretly and without permission.",
-      "Slowly over a period of time."
+      "Secretly and without permission."
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "Consolidation Review E defines gradually in this context as 'slowly over a period of time'.",
      "gloss": "gradually = تدريجيا"
     },
     {
      "q": "A supportive growth relationship can be transformative because it changes the way a person sees their own abilities. What does 'transformative' mean here?",
      "choices": [
+      "Remaining exactly the same.",
       "Causing an important positive change.",
       "Requiring very little effort.",
-      "Remaining exactly the same.",
       "Being difficult to recognize."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "Consolidation Review E defines transformative as 'causing an important positive change'.",
      "gloss": "transformative = محوِّل"
     },
     {
      "q": "Quiet exclusion can leave a student physically present but socially invisible. Which word is opposite in meaning to 'invisible' here?",
      "choices": [
-      "Recognized",
       "Isolated",
       "Ignored",
+      "Recognized",
       "Excluded"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "Consolidation Review E gives 'recognized' as the opposite of invisible in this context.",
      "gloss": "invisible = غير ملحوظ"
     },
@@ -6249,11 +6251,11 @@
      "q": "A person of the same age or social status as another is called a:",
      "choices": [
       "Consumer",
-      "Peer",
       "Organizer",
-      "Mentor"
+      "Mentor",
+      "Peer"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "Consolidation Review E defines this as a peer.",
      "gloss": "peer = نظير"
     },
@@ -6261,9 +6263,9 @@
      "q": "Direct support exchanged among members of a community is known as:",
      "choices": [
       "Mutual aid",
-      "Mass production",
+      "Loss aversion",
       "Greenwashing",
-      "Loss aversion"
+      "Mass production"
      ],
      "answer": 0,
      "explanation": "Consolidation Review E defines direct support among community members as mutual aid.",
@@ -6272,60 +6274,60 @@
     {
      "q": "Misleading claims that make a company appear more environmentally responsible are called:",
      "choices": [
+      "Outreach",
       "Greenwashing",
       "Solidarity",
-      "Outreach",
       "Upcycling"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "Consolidation Review E defines these claims as greenwashing, the practice described in the fast-fashion lesson.",
      "gloss": "greenwashing = ادعاء الاستدامة"
     },
     {
      "q": "Before submitting her application, Lina ............... by her mentor.",
      "choices": [
-      "had it checked",
-      "had checked it",
+      "had it checking",
       "was checked it",
-      "had it checking"
+      "had it checked",
+      "had checked it"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "The causative form is have + object + past participle: 'had it checked'.",
      "gloss": "causative = صيغة السببية"
     },
     {
      "q": "The Buddy Bench was ............... simple that several schools copied the idea.",
      "choices": [
-      "so",
       "such",
       "too",
-      "enough"
+      "enough",
+      "so"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "With an adjective alone we use so + adjective + that: 'so simple that several schools copied the idea'.",
      "gloss": "so ... that = لدرجة أن"
     },
     {
      "q": "Nour ............... the advert is misleading, but she ............... whether to report it or not.",
      "choices": [
-      "is believing / considers",
       "believes / is considering",
-      "is believing / is considering",
-      "believes / considers now"
+      "is believing / considers",
+      "believes / considers now",
+      "is believing / is considering"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "'Believe' is stative and takes the simple form, while 'consider' here describes an ongoing process and takes the continuous form.",
      "gloss": "stative verb = فعل حال"
     },
     {
      "q": "A discursive essay should:",
      "choices": [
-      "consider different perspectives before presenting a balanced conclusion",
       "use only informal expressions and personal jokes",
-      "present one opinion without evidence or acknowledgement of other views",
-      "begin with a greeting and end with a signature"
+      "consider different perspectives before presenting a balanced conclusion",
+      "begin with a greeting and end with a signature",
+      "present one opinion without evidence or acknowledgement of other views"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "Consolidation Review E defines a discursive essay as one that considers different perspectives before presenting a balanced conclusion.",
      "gloss": "discursive essay = مقال استقرائي"
     }
