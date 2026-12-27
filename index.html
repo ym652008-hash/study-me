@@ -2141,6 +2141,15 @@ window.loadStudyContent = function (cb) {
         if (typeof l.n !== "number") l.n = l.questions.length;
         arr.push(l);
       });
+      /* الدرس الجاهز اللي الملف مش حاططه في الترم ده بيتشال من الأجهزة اللي حفظته قبل كده
+         (زي ما درس اتنقل من ترم الأول للترم التاني). دروس المستخدم مش بتتلمس. */
+      var wantIds = {};
+      (src.lessons || []).forEach(function (l) { wantIds[l.id] = 1; });
+      var haveArr = b.lessons[mine.id];
+      if (haveArr && haveArr.length) {
+        var keptArr = haveArr.filter(function (l) { return !l.builtIn || wantIds[l.id]; });
+        if (keptArr.length !== haveArr.length) b.lessons[mine.id] = keptArr;
+      }
     });
     /* مواد البداية القديمة اللي مش من منهجه بتتشال من الأجهزة اللي حفظتها قبل كده */
     var OLD_STARTERS = { en: 1, fr: 1, sci: 1, prog: 1 };
