@@ -2157,6 +2157,9 @@ window.loadStudyContent = function (cb) {
     list.forEach(function (x) { have[x.id] = 1; });
     var drop = [];
     b.subjects.forEach(function (sub) {
+      /* مادة جاهزة الملف مش حاططها في الترم ده (اتنقلت لسنة تانية أو اتغير معرفها) بتتشال،
+         والمواد اللي الطالب عملها بنفسه مش بتتلمس */
+      if (sub.builtIn && !have[sub.id]) { drop.push(sub.id); return; }
       if (OLD_STARTERS[sub.id] && !have[sub.id]) drop.push(sub.id);
     });
     if (drop.length) {
