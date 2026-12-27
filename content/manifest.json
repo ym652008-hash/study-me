@@ -929,7 +929,172 @@
     "name": "اللغة الإنجليزية",
     "emoji": "🔤",
     "source": "",
-    "lessons": []
+    "lessons": [
+     {
+      "id": "eng2-6-1",
+      "unit": "Unit 6: The Space We Share",
+      "title": "A World We Borrow — Nobody owns a migrating bird",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-6-2",
+      "unit": "Unit 6: The Space We Share",
+      "title": "When Needs Compete — Sharing land that both people and wildlife need",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-6-3",
+      "unit": "Unit 6: The Space We Share",
+      "title": "Voices for the Voiceless — The Girl Who Wouldn't Forget",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-6-4",
+      "unit": "Unit 6: The Space We Share",
+      "title": "Global Citizens, Local Actions",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-7-1",
+      "unit": "Unit 7: Discovering Your Passion",
+      "title": "From Hobby to Opportunity — Flour on the Textbooks",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-7-2",
+      "unit": "Unit 7: Discovering Your Passion",
+      "title": "Building a Community Around Your Passion — The Bicycles in the Square",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-7-3",
+      "unit": "Unit 7: Discovering Your Passion",
+      "title": "Leaving Your Mark — Six Mismatched Pieces",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-7-4",
+      "unit": "Unit 7: Discovering Your Passion",
+      "title": "Time Well Spent: Balancing Passion and Priorities",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-8-1",
+      "unit": "Unit 8: Pathways to Progress",
+      "title": "Vocational Education in Egypt",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-8-2",
+      "unit": "Unit 8: Pathways to Progress",
+      "title": "International Vocational Voices Online",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-8-3",
+      "unit": "Unit 8: Pathways to Progress",
+      "title": "Schools That Build Character — The Egyptian-Japanese Model (Tokkatsu)",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-8-4",
+      "unit": "Unit 8: Pathways to Progress",
+      "title": "The Skills Employers Want — From School to Work",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-9-1",
+      "unit": "Unit 9: Circles of Belonging",
+      "title": "Finding My Place",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-9-2",
+      "unit": "Unit 9: Circles of Belonging",
+      "title": "Relationships That Help Us Grow",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-9-3",
+      "unit": "Unit 9: Circles of Belonging",
+      "title": "No One Left Behind — The Buddy Bench",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-9-4",
+      "unit": "Unit 9: Circles of Belonging",
+      "title": "Community That Cares — Grassroots Support Online",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-10-1",
+      "unit": "Unit 10: Behind the Buy",
+      "title": "Hidden Cost of a Click",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-10-2",
+      "unit": "Unit 10: Behind the Buy",
+      "title": "Chasing Validation — Buying for the audience, not for yourself",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-10-3",
+      "unit": "Unit 10: Behind the Buy",
+      "title": "The True Price of Fast Fashion",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-10-4",
+      "unit": "Unit 10: Behind the Buy",
+      "title": "Rethinking What We Buy: A Community Response",
+      "n": 10,
+      "questions": []
+     },
+     {
+      "id": "eng2-rev-c",
+      "unit": "Consolidation Review C",
+      "title": "Consolidation Review C — Unit 6: The Space We Share",
+      "n": 10,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "eng2-rev-d",
+      "unit": "Consolidation Review D",
+      "title": "Consolidation Review D — Units 7 and 8",
+      "n": 10,
+      "questions": [],
+      "review": true
+     },
+     {
+      "id": "eng2-rev-e",
+      "unit": "Consolidation Review E",
+      "title": "Consolidation Review E — Units 9 and 10",
+      "n": 10,
+      "questions": [],
+      "review": true
+     }
+    ]
    }
   ],
   "أولى بكالوريا · الترم الأول": [
