@@ -3603,6 +3603,8 @@ window.loadStudyContent = function (cb) {
         var t = Number(b.getAttribute("data-term"));
         if (t === curTerm()) return;
         viewTerm = t;
+        /* كل ترم بيجيب دروسه من ملف المحتوى أول ما تفتحه */
+        try { ensureContent(); } catch (e) {}
         syncActiveSubject();
         renderStudy();
         renderPlay();
