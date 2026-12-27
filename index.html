@@ -2135,7 +2135,16 @@ window.loadStudyContent = function (cb) {
       }
       (src.lessons || []).forEach(function (l) {
         var arr = b.lessons[mine.id] || (b.lessons[mine.id] = []);
-        for (var j = 0; j < arr.length; j++) if (arr[j].id === l.id) return;
+        for (var j = 0; j < arr.length; j++) if (arr[j].id === l.id) {
+          /* عنوان الدرس ووحدته وعدد أسئلته بيتحدّثوا من الملف لو اتغيروا بعد ما الجهاز حفظهم */
+          if (arr[j].builtIn) {
+            if (l.title) arr[j].title = l.title;
+            if (l.unit) arr[j].unit = l.unit;
+            if (typeof l.n === "number") arr[j].n = l.n;
+            if (l.review) arr[j].review = true; else delete arr[j].review;
+          }
+          return;
+        }
         l.builtIn = true;
         if (!l.questions) l.questions = [];
         if (typeof l.n !== "number") l.n = l.questions.length;
